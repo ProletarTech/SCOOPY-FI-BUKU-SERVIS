@@ -8,3 +8,4 @@
 *.pdf binary
 *.jpg binary
 *.png binary
+*.cjs text eol=lf
