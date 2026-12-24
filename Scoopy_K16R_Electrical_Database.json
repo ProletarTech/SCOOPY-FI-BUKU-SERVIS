@@ -1,0 +1,3155 @@
+{
+  "schema": "proletar.scoopy.electrical.v2",
+  "model": "Honda Scoopy PGM-FI eSP 2015 ACF110CSTG / K16R (BPR ACF110CST)",
+  "date": "2026-12-24",
+  "scope": "Database kelistrikan bertingkat; nilai OEM, turunan, dan data belum terverifikasi dipisahkan. Bukan representasi firmware atau panduan menjumper konektor.",
+  "sources": {
+    "BPR": {
+      "title": "Suplemen Pedoman Reparasi Scoopy PGM-FI (ACF110CST), bab 23",
+      "url": "https://docs.google.com/file/d/1tRhEQOTaXiNcd7KbnOHrGiiFuE26QS6w/view",
+      "scope": "BPR Honda; halaman 23-xx sama dengan halaman viewer xx. Pratinjau dibaca; unduh dibatasi pemilik."
+    },
+    "CAT": {
+      "title": "Katalog Scoopy PGM-FI K16, 20.03.2015",
+      "url": "https://www.hondacengkareng.com/wp-content/uploads/2016/02/Katalog-Suku-Cadang-Honda-Scoopy-eSP-K16.pdf",
+      "scope": "Hanya kolom 2015(TG)/ACF110CSTG; pilihan pemasok/Classic/Sporty dipisahkan."
+    },
+    "YUASA": {
+      "title": "Yuasa YTZ6V technical specifications",
+      "url": "https://www.yuasabatteries.com/battery/ytz6v/",
+      "scope": "Datasheet produk YTZ6V; bukan GTZ6V atau hasil tes motor."
+    },
+    "RELAY": {
+      "title": "Honda Cengkareng – Relay Comp Power 5 Pin 38502GGZJ01",
+      "url": "https://www.hondacengkareng.com/produk/relay-comp-power-38502ggzj01/",
+      "scope": "Nomor cocok; foto produk distributor, bukan foto motor pengguna."
+    },
+    "RELAYIMG": {
+      "title": "Foto relay Mitsuba 38502-GGZ-J01 berlabel HGP",
+      "url": "https://shopee.co.id/RELAY-COMP-POWER-38502-GGZ-J01-RELAY-PENGISIAN-KAKI-5-BEAT-POP-BEAT-ECO-BEAT-STREET-GENIO-SCOOPY-FI-2015-2024-ORI-VIETNAM-i.22903895.14223123902",
+      "scope": "Referensi pasar: terlihat housing hitam, cap Mitsuba dan label PN; warna terminal/housing dapat bervariasi."
+    },
+    "VS": {
+      "title": "Honda Cengkareng – Sensor Speed 37700K48A01",
+      "url": "https://www.hondacengkareng.com/produk/sensor-assy-speed-37700k48a01/",
+      "scope": "Listing dealer nomor OEM cocok, termasuk Scoopy K16."
+    },
+    "INJ": {
+      "title": "Bike Parts Honda – 16450-K03-N31 injector",
+      "url": "https://www.bike-parts-honda.com/honda-motorcycle/assignment_spare_parts/16450-K03-N31",
+      "scope": "Referensi OEM pihak penjual, bukan foto terverifikasi fisik."
+    },
+    "STATOR": {
+      "title": "Listing Blibli stator 31220-K16-A41",
+      "url": "https://www.blibli.com/p/spull-magnet-magnit-motor-honda-scoopy-fi-k16g-31220k16a41-31220-k16-a41-stator-comp-ori-original-honda-ahm-hgp/ps--SUM-70059-00375",
+      "scope": "Nomor sama, deskripsi generasi ambigu; kandidat foto saja. Kesesuaian model dari katalog resmi, bukan marketplace."
+    }
+  },
+  "components": [
+    {
+      "id": "ecm",
+      "name": "ECM / control unit engine",
+      "oem_numbers": [
+        "30400-K25-611"
+      ],
+      "group": "F-41-2",
+      "catalog_page": 107,
+      "ref": 1,
+      "status": "OEM catalog",
+      "source": "CAT",
+      "url": "https://www.hondacengkareng.com/wp-content/uploads/2016/02/Katalog-Suku-Cadang-Honda-Scoopy-eSP-K16.pdf#page=109",
+      "notes": "33P hitam + 7P cokelat sesuai BPR; cocokan label fisik K25G-611, bukan klaim semua BIN kompatibel.",
+      "photo_source": null
+    },
+    {
+      "id": "ecm_cover",
+      "name": "Cover ECM",
+      "oem_numbers": [
+        "30401-GGZ-J00"
+      ],
+      "group": "F-41-2",
+      "catalog_page": 107,
+      "ref": 2,
+      "status": "OEM catalog",
+      "source": "CAT",
+      "url": "https://www.hondacengkareng.com/wp-content/uploads/2016/02/Katalog-Suku-Cadang-Honda-Scoopy-eSP-K16.pdf#page=109",
+      "notes": "",
+      "photo_source": null
+    },
+    {
+      "id": "coil",
+      "name": "Koil pengapian",
+      "oem_numbers": [
+        "30510-K16-A41"
+      ],
+      "group": "F-41-2",
+      "catalog_page": 107,
+      "ref": 3,
+      "status": "OEM catalog",
+      "source": "CAT",
+      "url": "https://www.hondacengkareng.com/wp-content/uploads/2016/02/Katalog-Suku-Cadang-Honda-Scoopy-eSP-K16.pdf#page=109",
+      "notes": "",
+      "photo_source": null,
+      "photo_reference": {
+        "pn": "30510-K16-A41",
+        "source": "https://www.lazada.co.id/products/coil-koil-scoopy-fi-esp-k16-original-ahm-i4672814418.html",
+        "image_url": "https://id-test-11.slatic.net/p/ac99d39e014af939699483caefc82d0a.jpg",
+        "description": "Foto koil berikut kabel dan konektor; label part cocok.",
+        "status": "Marketplace photo – visible PN match; authenticity and production variation unverified"
+      }
+    },
+    {
+      "id": "plugcap",
+      "name": "Tutup busi / noise suppressor",
+      "oem_numbers": [
+        "30700-K50-T01",
+        "30700-KYZ-901"
+      ],
+      "group": "F-41-2",
+      "catalog_page": 107,
+      "ref": 5,
+      "status": "OEM catalog",
+      "source": "CAT",
+      "url": "https://www.hondacengkareng.com/wp-content/uploads/2016/02/Katalog-Suku-Cadang-Honda-Scoopy-eSP-K16.pdf#page=109",
+      "notes": "Pilihan pemasok TO / NG.",
+      "photo_source": null
+    },
+    {
+      "id": "rectifier",
+      "name": "Rectifier assy silicon",
+      "oem_numbers": [
+        "31700-124-008"
+      ],
+      "group": "F-41-2",
+      "catalog_page": 107,
+      "ref": 6,
+      "status": "OEM catalog",
+      "source": "CAT",
+      "url": "https://www.hondacengkareng.com/wp-content/uploads/2016/02/Katalog-Suku-Cadang-Honda-Scoopy-eSP-K16.pdf#page=109",
+      "notes": "Bukan bukti adanya kiprok eksternal seperti generasi lama; fungsi detail perlu tracing.",
+      "photo_source": null
+    },
+    {
+      "id": "harness",
+      "name": "Kabel bodi / wire harness",
+      "oem_numbers": [
+        "3210A-K16-A40"
+      ],
+      "group": "F-41-2",
+      "catalog_page": 107,
+      "ref": 7,
+      "status": "OEM catalog",
+      "source": "CAT",
+      "url": "https://www.hondacengkareng.com/wp-content/uploads/2016/02/Katalog-Suku-Cadang-Honda-Scoopy-eSP-K16.pdf#page=109",
+      "notes": "",
+      "photo_source": null
+    },
+    {
+      "id": "key",
+      "name": "Key set",
+      "oem_numbers": [
+        "35010-K16-A40"
+      ],
+      "group": "F-41-2",
+      "catalog_page": 107,
+      "ref": 8,
+      "status": "OEM catalog",
+      "source": "CAT",
+      "url": "https://www.hondacengkareng.com/wp-content/uploads/2016/02/Katalog-Suku-Cadang-Honda-Scoopy-eSP-K16.pdf#page=109",
+      "notes": "",
+      "photo_source": null
+    },
+    {
+      "id": "answerback",
+      "name": "Module answer back",
+      "oem_numbers": [
+        "35113-K27-V51"
+      ],
+      "group": "F-41-2",
+      "catalog_page": 107,
+      "ref": 11,
+      "status": "OEM catalog",
+      "source": "CAT",
+      "url": "https://www.hondacengkareng.com/wp-content/uploads/2016/02/Katalog-Suku-Cadang-Honda-Scoopy-eSP-K16.pdf#page=109",
+      "notes": "",
+      "photo_source": null
+    },
+    {
+      "id": "seat_switch",
+      "name": "Switch seat opener",
+      "oem_numbers": [
+        "35190-K46-N01"
+      ],
+      "group": "F-41-2",
+      "catalog_page": 107,
+      "ref": 14,
+      "status": "OEM catalog",
+      "source": "CAT",
+      "url": "https://www.hondacengkareng.com/wp-content/uploads/2016/02/Katalog-Suku-Cadang-Honda-Scoopy-eSP-K16.pdf#page=109",
+      "notes": "",
+      "photo_source": null
+    },
+    {
+      "id": "horn",
+      "name": "Klakson",
+      "oem_numbers": [
+        "38110-K16-A21"
+      ],
+      "group": "F-41-2",
+      "catalog_page": 107,
+      "ref": 16,
+      "status": "OEM catalog",
+      "source": "CAT",
+      "url": "https://www.hondacengkareng.com/wp-content/uploads/2016/02/Katalog-Suku-Cadang-Honda-Scoopy-eSP-K16.pdf#page=109",
+      "notes": "",
+      "photo_source": null
+    },
+    {
+      "id": "flasher",
+      "name": "Relay sein",
+      "oem_numbers": [
+        "38301-GBG-911",
+        "38301-K16-901"
+      ],
+      "group": "F-41-2",
+      "catalog_page": 107,
+      "ref": "18–19",
+      "status": "OEM catalog",
+      "source": "CAT",
+      "url": "https://www.hondacengkareng.com/wp-content/uploads/2016/02/Katalog-Suku-Cadang-Honda-Scoopy-eSP-K16.pdf#page=109",
+      "notes": "Varian katalog.",
+      "photo_source": null
+    },
+    {
+      "id": "buzzer",
+      "name": "Buzzer",
+      "oem_numbers": [
+        "38720-KVG-V41"
+      ],
+      "group": "F-41-2",
+      "catalog_page": 108,
+      "ref": 24,
+      "status": "OEM catalog",
+      "source": "CAT",
+      "url": "https://www.hondacengkareng.com/wp-content/uploads/2016/02/Katalog-Suku-Cadang-Honda-Scoopy-eSP-K16.pdf#page=110",
+      "notes": "",
+      "photo_source": null
+    },
+    {
+      "id": "battery",
+      "name": "Aki",
+      "oem_numbers": [
+        "31500-KZR-601",
+        "31500-KZR-602"
+      ],
+      "group": "F-40-1",
+      "catalog_page": 102,
+      "ref": 1,
+      "status": "OEM catalog",
+      "source": "CAT",
+      "url": "https://www.hondacengkareng.com/wp-content/uploads/2016/02/Katalog-Suku-Cadang-Honda-Scoopy-eSP-K16.pdf#page=104",
+      "notes": "Yuasa YTZ6V / GS GTZ6V, 12 V 5 Ah. Jangan gunakan CCA sebagai arus starter.",
+      "photo_source": "YUASA"
+    },
+    {
+      "id": "battery_harness",
+      "name": "Sub harness aki",
+      "oem_numbers": [
+        "32102-K16-A40"
+      ],
+      "group": "F-40-1",
+      "catalog_page": 102,
+      "ref": 2,
+      "status": "OEM catalog",
+      "source": "CAT",
+      "url": "https://www.hondacengkareng.com/wp-content/uploads/2016/02/Katalog-Suku-Cadang-Honda-Scoopy-eSP-K16.pdf#page=104",
+      "notes": "",
+      "photo_source": null
+    },
+    {
+      "id": "dlc_cap",
+      "name": "Dummy cap DLC 4P merah",
+      "oem_numbers": [
+        "32606-GEV-761"
+      ],
+      "group": "F-40-1",
+      "catalog_page": 102,
+      "ref": 3,
+      "status": "OEM catalog",
+      "source": "CAT",
+      "url": "https://www.hondacengkareng.com/wp-content/uploads/2016/02/Katalog-Suku-Cadang-Honda-Scoopy-eSP-K16.pdf#page=104",
+      "notes": "",
+      "photo_source": null
+    },
+    {
+      "id": "main_relay",
+      "name": "Relay utama 4P micro ISO",
+      "oem_numbers": [
+        "38501-KVZ-631",
+        "38501-KWN-901"
+      ],
+      "group": "F-40-1",
+      "catalog_page": 102,
+      "ref": 4,
+      "status": "OEM catalog",
+      "source": "CAT",
+      "url": "https://www.hondacengkareng.com/wp-content/uploads/2016/02/Katalog-Suku-Cadang-Honda-Scoopy-eSP-K16.pdf#page=104",
+      "notes": "Mitsuba / Omron; jangan menganggap nomor kaki ISO umum sama dengan OEM.",
+      "photo_source": null
+    },
+    {
+      "id": "starter_relay",
+      "name": "Relay starter/pengisian 5P micro ISO",
+      "oem_numbers": [
+        "38502-GGZ-J01"
+      ],
+      "group": "F-40-1",
+      "catalog_page": 102,
+      "ref": 5,
+      "status": "OEM catalog",
+      "source": "CAT",
+      "url": "https://www.hondacengkareng.com/wp-content/uploads/2016/02/Katalog-Suku-Cadang-Honda-Scoopy-eSP-K16.pdf#page=104",
+      "notes": "Housing hitam pada foto berlabel; warna aktual bisa berbeda. Diagram uji BPR p72 mengandung konflik label terminal.",
+      "photo_source": "RELAY",
+      "photo_reference": {
+        "pn": "38502-GGZ-J01",
+        "source": "https://shopee.co.id/RELAY-COMP-POWER-38502-GGZ-J01-RELAY-PENGISIAN-KAKI-5-BEAT-POP-BEAT-ECO-BEAT-STREET-GENIO-SCOOPY-FI-2015-2024-ORI-VIETNAM-i.22903895.14223123902",
+        "image_url": "https://down-id.img.susercontent.com/file/id-11134207-7rasi-m5b7d86jsshse6",
+        "description": "Foto relay Mitsuba housing hitam serta kemasan berlabel PN; bukan pemetaan kaki relay.",
+        "status": "Marketplace photo – visible PN match; authenticity and production variation unverified"
+      }
+    },
+    {
+      "id": "fuse5",
+      "name": "Sekring mini 5 A",
+      "oem_numbers": [
+        "98200-40500"
+      ],
+      "group": "F-40-1",
+      "catalog_page": 102,
+      "ref": 10,
+      "status": "OEM catalog",
+      "source": "CAT",
+      "url": "https://www.hondacengkareng.com/wp-content/uploads/2016/02/Katalog-Suku-Cadang-Honda-Scoopy-eSP-K16.pdf#page=104",
+      "notes": "",
+      "photo_source": null
+    },
+    {
+      "id": "fuse10",
+      "name": "Sekring mini 10 A",
+      "oem_numbers": [
+        "98200-41001"
+      ],
+      "group": "F-40-1",
+      "catalog_page": 102,
+      "ref": 11,
+      "status": "OEM catalog",
+      "source": "CAT",
+      "url": "https://www.hondacengkareng.com/wp-content/uploads/2016/02/Katalog-Suku-Cadang-Honda-Scoopy-eSP-K16.pdf#page=104",
+      "notes": "",
+      "photo_source": null
+    },
+    {
+      "id": "fuse25",
+      "name": "Sekring mini 25 A",
+      "oem_numbers": [
+        "98200-42500"
+      ],
+      "group": "F-40-1",
+      "catalog_page": 102,
+      "ref": 12,
+      "status": "OEM catalog",
+      "source": "CAT",
+      "url": "https://www.hondacengkareng.com/wp-content/uploads/2016/02/Katalog-Suku-Cadang-Honda-Scoopy-eSP-K16.pdf#page=104",
+      "notes": "",
+      "photo_source": null
+    },
+    {
+      "id": "stator",
+      "name": "Stator alternator / ACG",
+      "oem_numbers": [
+        "31220-K16-A41"
+      ],
+      "group": "E-10",
+      "catalog_page": 45,
+      "ref": 3,
+      "status": "OEM catalog",
+      "source": "CAT",
+      "url": "https://www.hondacengkareng.com/wp-content/uploads/2016/02/Katalog-Suku-Cadang-Honda-Scoopy-eSP-K16.pdf#page=47",
+      "notes": "ACG tiga jalur fasa; stator dan sensor CKP jangan disamakan.",
+      "photo_source": "STATOR"
+    },
+    {
+      "id": "flywheel",
+      "name": "Flywheel ACG",
+      "oem_numbers": [
+        "31210-K50-T01"
+      ],
+      "group": "E-10",
+      "catalog_page": 45,
+      "ref": 2,
+      "status": "OEM catalog",
+      "source": "CAT",
+      "url": "https://www.hondacengkareng.com/wp-content/uploads/2016/02/Katalog-Suku-Cadang-Honda-Scoopy-eSP-K16.pdf#page=47",
+      "notes": "",
+      "photo_source": null
+    },
+    {
+      "id": "fan",
+      "name": "Kipas pendingin ACG",
+      "oem_numbers": [
+        "19510-K44-V00"
+      ],
+      "group": "E-10",
+      "catalog_page": 45,
+      "ref": 1,
+      "status": "OEM catalog",
+      "source": "CAT",
+      "url": "https://www.hondacengkareng.com/wp-content/uploads/2016/02/Katalog-Suku-Cadang-Honda-Scoopy-eSP-K16.pdf#page=47",
+      "notes": "",
+      "photo_source": null
+    },
+    {
+      "id": "eot",
+      "name": "Sensor suhu oli EOT",
+      "oem_numbers": [
+        "37750-KPH-701",
+        "37750-K16-A21"
+      ],
+      "group": "E-3",
+      "catalog_page": 39,
+      "ref": 8,
+      "status": "OEM catalog",
+      "source": "CAT",
+      "url": "https://www.hondacengkareng.com/wp-content/uploads/2016/02/Katalog-Suku-Cadang-Honda-Scoopy-eSP-K16.pdf#page=41",
+      "notes": "2P hitam; pilihan PA/MI.",
+      "photo_source": null
+    },
+    {
+      "id": "o2",
+      "name": "Sensor oksigen",
+      "oem_numbers": [
+        "36532-K50-T01"
+      ],
+      "group": "E-3",
+      "catalog_page": 40,
+      "ref": 17,
+      "status": "OEM catalog",
+      "source": "CAT",
+      "url": "https://www.hondacengkareng.com/wp-content/uploads/2016/02/Katalog-Suku-Cadang-Honda-Scoopy-eSP-K16.pdf#page=42",
+      "notes": "NG; sensor satu jalur sinyal berdasarkan diagram.",
+      "photo_source": null
+    },
+    {
+      "id": "sparkplug",
+      "name": "Busi",
+      "oem_numbers": [
+        "31919-K25-601",
+        "31919-K25-602"
+      ],
+      "group": "E-3",
+      "catalog_page": 39,
+      "ref": 5,
+      "status": "OEM catalog",
+      "source": "CAT",
+      "url": "https://www.hondacengkareng.com/wp-content/uploads/2016/02/Katalog-Suku-Cadang-Honda-Scoopy-eSP-K16.pdf#page=41",
+      "notes": "NGK MR9C-9N / Denso U27EPR-N9.",
+      "photo_source": null
+    },
+    {
+      "id": "vs",
+      "name": "Sensor kecepatan VS",
+      "oem_numbers": [
+        "37700-K48-A01"
+      ],
+      "group": "E-19-21",
+      "catalog_page": 60,
+      "ref": 9,
+      "status": "OEM catalog",
+      "source": "CAT",
+      "url": "https://www.hondacengkareng.com/wp-content/uploads/2016/02/Katalog-Suku-Cadang-Honda-Scoopy-eSP-K16.pdf#page=62",
+      "notes": "3P hitam; nomor OEM cocok listing dealer.",
+      "photo_source": "VS",
+      "photo_reference": {
+        "pn": "37700-K48-A01",
+        "source": "https://shopee.co.id/sensor-speed-Vario-125-lama-Vario-Vario-125-LED-Vario-150-sensor-spedo-meter-Vario-125-sensor-speed-sensor-spidometer-Vario-125-150-original-i.105548143.15159722344",
+        "image_url": "https://down-id.img.susercontent.com/file/6f99344a2d876832feb62776e0a8977c",
+        "description": "Label PN cocok; housing plastik hitam, lubang pemasangan berpelapis kuningan; kandidat fisik.",
+        "status": "Marketplace photo – visible PN match; authenticity and production variation unverified"
+      }
+    },
+    {
+      "id": "tb",
+      "name": "Throttle body termasuk TP",
+      "oem_numbers": [
+        "16400-K16-A41"
+      ],
+      "group": "E-22-1",
+      "catalog_page": 65,
+      "ref": 5,
+      "status": "OEM catalog",
+      "source": "CAT",
+      "url": "https://www.hondacengkareng.com/wp-content/uploads/2016/02/Katalog-Suku-Cadang-Honda-Scoopy-eSP-K16.pdf#page=67",
+      "notes": "ID GQRAB A; sensor TP tidak diberi nomor terpisah pada baris ini.",
+      "photo_source": null
+    },
+    {
+      "id": "tb_body",
+      "name": "Body set throttle body",
+      "oem_numbers": [
+        "16410-K16-A41"
+      ],
+      "group": "E-22-1",
+      "catalog_page": 65,
+      "ref": 6,
+      "status": "OEM catalog",
+      "source": "CAT",
+      "url": "https://www.hondacengkareng.com/wp-content/uploads/2016/02/Katalog-Suku-Cadang-Honda-Scoopy-eSP-K16.pdf#page=67",
+      "notes": "",
+      "photo_source": null
+    },
+    {
+      "id": "injector",
+      "name": "Injektor bahan bakar",
+      "oem_numbers": [
+        "16450-K03-N31"
+      ],
+      "group": "E-22-1",
+      "catalog_page": 65,
+      "ref": 7,
+      "status": "OEM catalog",
+      "source": "CAT",
+      "url": "https://www.hondacengkareng.com/wp-content/uploads/2016/02/Katalog-Suku-Cadang-Honda-Scoopy-eSP-K16.pdf#page=67",
+      "notes": "2P hitam.",
+      "photo_source": "INJ",
+      "photo_reference": {
+        "pn": "16450-K03-N31",
+        "source": "https://shopee.co.id/injector-injektor-injeksi-revo-fi-revo-fit-injeksi-beat-esp-beat-eco-beat-street-16450K03N31-i.135961898.9914254911",
+        "image_url": "https://down-id.img.susercontent.com/file/1a533a674caa2ae7a694e8bbc6ac08a3",
+        "description": "Foto label 16450-K03-N31, injektor dan O-ring; kandidat bentuk fisik.",
+        "status": "Marketplace photo – visible PN match; authenticity and production variation unverified"
+      }
+    },
+    {
+      "id": "solenoid",
+      "name": "Solenoid peninggi stasioner",
+      "oem_numbers": [
+        "16480-KVB-S51"
+      ],
+      "group": "E-22-1",
+      "catalog_page": 65,
+      "ref": 9,
+      "status": "OEM catalog",
+      "source": "CAT",
+      "url": "https://www.hondacengkareng.com/wp-content/uploads/2016/02/Katalog-Suku-Cadang-Honda-Scoopy-eSP-K16.pdf#page=67",
+      "notes": "",
+      "photo_source": null
+    },
+    {
+      "id": "pump",
+      "name": "Pompa bensin",
+      "oem_numbers": [
+        "16700-K46-N02"
+      ],
+      "group": "F-26",
+      "catalog_page": 92,
+      "ref": 1,
+      "status": "OEM catalog",
+      "source": "CAT",
+      "url": "https://www.hondacengkareng.com/wp-content/uploads/2016/02/Katalog-Suku-Cadang-Honda-Scoopy-eSP-K16.pdf#page=94",
+      "notes": "Bukan 16700-K16-305 generasi 2012.",
+      "photo_source": null
+    },
+    {
+      "id": "fuel_level",
+      "name": "Fuel unit / pelampung bensin",
+      "oem_numbers": [
+        "37800-K46-N01"
+      ],
+      "group": "F-26",
+      "catalog_page": 92,
+      "ref": 16,
+      "status": "OEM catalog",
+      "source": "CAT",
+      "url": "https://www.hondacengkareng.com/wp-content/uploads/2016/02/Katalog-Suku-Cadang-Honda-Scoopy-eSP-K16.pdf#page=94",
+      "notes": "",
+      "photo_source": null
+    },
+    {
+      "id": "headlamp",
+      "name": "Unit lampu depan",
+      "oem_numbers": [
+        "33110-K16-A41",
+        "33110-K16-A01"
+      ],
+      "group": "F-1",
+      "catalog_page": 66,
+      "ref": 1,
+      "status": "OEM catalog",
+      "source": "CAT",
+      "url": "https://www.hondacengkareng.com/wp-content/uploads/2016/02/Katalog-Suku-Cadang-Honda-Scoopy-eSP-K16.pdf#page=68",
+      "notes": "Sporty / Classic.",
+      "photo_source": null
+    },
+    {
+      "id": "headbulb",
+      "name": "Bohlam lampu depan",
+      "oem_numbers": [
+        "34901-KZL-841"
+      ],
+      "group": "F-1",
+      "catalog_page": 66,
+      "ref": 5,
+      "status": "OEM catalog",
+      "source": "CAT",
+      "url": "https://www.hondacengkareng.com/wp-content/uploads/2016/02/Katalog-Suku-Cadang-Honda-Scoopy-eSP-K16.pdf#page=68",
+      "notes": "",
+      "photo_source": null
+    },
+    {
+      "id": "meter",
+      "name": "Speedometer assembly",
+      "oem_numbers": [
+        "37200-K16-A41"
+      ],
+      "group": "F-2",
+      "catalog_page": 67,
+      "ref": 4,
+      "status": "OEM catalog",
+      "source": "CAT",
+      "url": "https://www.hondacengkareng.com/wp-content/uploads/2016/02/Katalog-Suku-Cadang-Honda-Scoopy-eSP-K16.pdf#page=69",
+      "notes": "",
+      "photo_source": null
+    },
+    {
+      "id": "meter_socket",
+      "name": "Soket bohlam speedometer",
+      "oem_numbers": [
+        "37224-K16-A41"
+      ],
+      "group": "F-2",
+      "catalog_page": 67,
+      "ref": 9,
+      "status": "OEM catalog",
+      "source": "CAT",
+      "url": "https://www.hondacengkareng.com/wp-content/uploads/2016/02/Katalog-Suku-Cadang-Honda-Scoopy-eSP-K16.pdf#page=69",
+      "notes": "",
+      "photo_source": null
+    },
+    {
+      "id": "meter_bulb",
+      "name": "Bohlam meter 1.7 W",
+      "oem_numbers": [
+        "34908-KVE-900",
+        "34908-MB9-871"
+      ],
+      "group": "F-2",
+      "catalog_page": 67,
+      "ref": 2,
+      "status": "OEM catalog",
+      "source": "CAT",
+      "url": "https://www.hondacengkareng.com/wp-content/uploads/2016/02/Katalog-Suku-Cadang-Honda-Scoopy-eSP-K16.pdf#page=69",
+      "notes": "",
+      "photo_source": null
+    },
+    {
+      "id": "starter_switch",
+      "name": "Switch starter",
+      "oem_numbers": [
+        "35160-KYZ-901"
+      ],
+      "group": "F-4-1",
+      "catalog_page": 72,
+      "ref": 5,
+      "status": "OEM catalog",
+      "source": "CAT",
+      "url": "https://www.hondacengkareng.com/wp-content/uploads/2016/02/Katalog-Suku-Cadang-Honda-Scoopy-eSP-K16.pdf#page=74",
+      "notes": "",
+      "photo_source": null
+    },
+    {
+      "id": "dimmer",
+      "name": "Switch lampu jauh/dekat",
+      "oem_numbers": [
+        "35170-KYZ-901"
+      ],
+      "group": "F-4-1",
+      "catalog_page": 72,
+      "ref": 8,
+      "status": "OEM catalog",
+      "source": "CAT",
+      "url": "https://www.hondacengkareng.com/wp-content/uploads/2016/02/Katalog-Suku-Cadang-Honda-Scoopy-eSP-K16.pdf#page=74",
+      "notes": "",
+      "photo_source": null
+    },
+    {
+      "id": "horn_switch",
+      "name": "Switch klakson",
+      "oem_numbers": [
+        "35180-K03-N31"
+      ],
+      "group": "F-4-1",
+      "catalog_page": 72,
+      "ref": 9,
+      "status": "OEM catalog",
+      "source": "CAT",
+      "url": "https://www.hondacengkareng.com/wp-content/uploads/2016/02/Katalog-Suku-Cadang-Honda-Scoopy-eSP-K16.pdf#page=74",
+      "notes": "",
+      "photo_source": null
+    },
+    {
+      "id": "iss_switch",
+      "name": "Switch idle stop",
+      "oem_numbers": [
+        "35190-KWN-902"
+      ],
+      "group": "F-4-1",
+      "catalog_page": 72,
+      "ref": 10,
+      "status": "OEM catalog",
+      "source": "CAT",
+      "url": "https://www.hondacengkareng.com/wp-content/uploads/2016/02/Katalog-Suku-Cadang-Honda-Scoopy-eSP-K16.pdf#page=74",
+      "notes": "",
+      "photo_source": null
+    },
+    {
+      "id": "turn_switch",
+      "name": "Switch sein",
+      "oem_numbers": [
+        "35200-K03-N31"
+      ],
+      "group": "F-4-1",
+      "catalog_page": 72,
+      "ref": 11,
+      "status": "OEM catalog",
+      "source": "CAT",
+      "url": "https://www.hondacengkareng.com/wp-content/uploads/2016/02/Katalog-Suku-Cadang-Honda-Scoopy-eSP-K16.pdf#page=74",
+      "notes": "",
+      "photo_source": null
+    },
+    {
+      "id": "rear_brake",
+      "name": "Switch rem belakang",
+      "oem_numbers": [
+        "35340-K16-901"
+      ],
+      "group": "F-4-1",
+      "catalog_page": 72,
+      "ref": 14,
+      "status": "OEM catalog",
+      "source": "CAT",
+      "url": "https://www.hondacengkareng.com/wp-content/uploads/2016/02/Katalog-Suku-Cadang-Honda-Scoopy-eSP-K16.pdf#page=74",
+      "notes": "",
+      "photo_source": null
+    },
+    {
+      "id": "front_brake",
+      "name": "Switch rem depan",
+      "oem_numbers": [
+        "35340-KWB-601"
+      ],
+      "group": "F-5",
+      "catalog_page": 74,
+      "ref": 1,
+      "status": "OEM catalog",
+      "source": "CAT",
+      "url": "https://www.hondacengkareng.com/wp-content/uploads/2016/02/Katalog-Suku-Cadang-Honda-Scoopy-eSP-K16.pdf#page=76",
+      "notes": "",
+      "photo_source": null
+    },
+    {
+      "id": "stand",
+      "name": "Switch standar samping",
+      "oem_numbers": [
+        "35700-K16-A41"
+      ],
+      "group": "F-35",
+      "catalog_page": 95,
+      "ref": 3,
+      "status": "OEM catalog",
+      "source": "CAT",
+      "url": "https://www.hondacengkareng.com/wp-content/uploads/2016/02/Katalog-Suku-Cadang-Honda-Scoopy-eSP-K16.pdf#page=97",
+      "notes": "",
+      "photo_source": null
+    },
+    {
+      "id": "turn_fr",
+      "name": "Sein depan kanan",
+      "oem_numbers": [
+        "33402-K16-901"
+      ],
+      "group": "F-37",
+      "catalog_page": 98,
+      "ref": 2,
+      "status": "OEM catalog",
+      "source": "CAT",
+      "url": "https://www.hondacengkareng.com/wp-content/uploads/2016/02/Katalog-Suku-Cadang-Honda-Scoopy-eSP-K16.pdf#page=100",
+      "notes": "",
+      "photo_source": null
+    },
+    {
+      "id": "turn_fl",
+      "name": "Sein depan kiri",
+      "oem_numbers": [
+        "33452-K16-901"
+      ],
+      "group": "F-37",
+      "catalog_page": 98,
+      "ref": 4,
+      "status": "OEM catalog",
+      "source": "CAT",
+      "url": "https://www.hondacengkareng.com/wp-content/uploads/2016/02/Katalog-Suku-Cadang-Honda-Scoopy-eSP-K16.pdf#page=100",
+      "notes": "",
+      "photo_source": null
+    },
+    {
+      "id": "turn_rr",
+      "name": "Sein belakang kanan",
+      "oem_numbers": [
+        "33602-K16-901"
+      ],
+      "group": "F-37",
+      "catalog_page": 98,
+      "ref": 6,
+      "status": "OEM catalog",
+      "source": "CAT",
+      "url": "https://www.hondacengkareng.com/wp-content/uploads/2016/02/Katalog-Suku-Cadang-Honda-Scoopy-eSP-K16.pdf#page=100",
+      "notes": "",
+      "photo_source": null
+    },
+    {
+      "id": "turn_rl",
+      "name": "Sein belakang kiri",
+      "oem_numbers": [
+        "33652-K16-901"
+      ],
+      "group": "F-37",
+      "catalog_page": 98,
+      "ref": 8,
+      "status": "OEM catalog",
+      "source": "CAT",
+      "url": "https://www.hondacengkareng.com/wp-content/uploads/2016/02/Katalog-Suku-Cadang-Honda-Scoopy-eSP-K16.pdf#page=100",
+      "notes": "",
+      "photo_source": null
+    },
+    {
+      "id": "turnbulb",
+      "name": "Bohlam sein amber 10 W",
+      "oem_numbers": [
+        "34905-KAN-W01"
+      ],
+      "group": "F-37",
+      "catalog_page": 98,
+      "ref": 10,
+      "status": "OEM catalog",
+      "source": "CAT",
+      "url": "https://www.hondacengkareng.com/wp-content/uploads/2016/02/Katalog-Suku-Cadang-Honda-Scoopy-eSP-K16.pdf#page=100",
+      "notes": "",
+      "photo_source": null
+    },
+    {
+      "id": "positionbulb",
+      "name": "Bohlam senja T10 3.4 W",
+      "oem_numbers": [
+        "34908-GA7-701"
+      ],
+      "group": "F-37",
+      "catalog_page": 98,
+      "ref": 11,
+      "status": "OEM catalog",
+      "source": "CAT",
+      "url": "https://www.hondacengkareng.com/wp-content/uploads/2016/02/Katalog-Suku-Cadang-Honda-Scoopy-eSP-K16.pdf#page=100",
+      "notes": "",
+      "photo_source": null
+    },
+    {
+      "id": "tail",
+      "name": "Unit lampu belakang",
+      "oem_numbers": [
+        "33710-K16-A41"
+      ],
+      "group": "F-38",
+      "catalog_page": 99,
+      "ref": 1,
+      "status": "OEM catalog",
+      "source": "CAT",
+      "url": "https://www.hondacengkareng.com/wp-content/uploads/2016/02/Katalog-Suku-Cadang-Honda-Scoopy-eSP-K16.pdf#page=101",
+      "notes": "",
+      "photo_source": null
+    },
+    {
+      "id": "tail_socket",
+      "name": "Soket lampu belakang",
+      "oem_numbers": [
+        "33750-K16-A01"
+      ],
+      "group": "F-38",
+      "catalog_page": 99,
+      "ref": 2,
+      "status": "OEM catalog",
+      "source": "CAT",
+      "url": "https://www.hondacengkareng.com/wp-content/uploads/2016/02/Katalog-Suku-Cadang-Honda-Scoopy-eSP-K16.pdf#page=101",
+      "notes": "",
+      "photo_source": null
+    },
+    {
+      "id": "tailbulb",
+      "name": "Bohlam rem / posisi",
+      "oem_numbers": [
+        "34906-GB6-921"
+      ],
+      "group": "F-38",
+      "catalog_page": 99,
+      "ref": 3,
+      "status": "OEM catalog",
+      "source": "CAT",
+      "url": "https://www.hondacengkareng.com/wp-content/uploads/2016/02/Katalog-Suku-Cadang-Honda-Scoopy-eSP-K16.pdf#page=101",
+      "notes": "",
+      "photo_source": null
+    }
+  ],
+  "pins": [
+    {
+      "pin": "A1",
+      "label": "P-GND",
+      "wire": "G",
+      "function": "Ground rangkaian CKP",
+      "direction": "input",
+      "connector": "33P hitam",
+      "source": "BPR",
+      "page": 26,
+      "status": "OEM transcription",
+      "note": ""
+    },
+    {
+      "pin": "A2",
+      "label": "VOUT",
+      "wire": "Br/Bl",
+      "function": "Jalur VOUT CKP",
+      "direction": "input",
+      "connector": "33P hitam",
+      "source": "BPR",
+      "page": 26,
+      "status": "OEM transcription",
+      "note": "Arah CKP/EOT rinci perlu verifikasi"
+    },
+    {
+      "pin": "A3",
+      "label": "B-CUT",
+      "wire": "R/W",
+      "function": "Daya aki via sekring 5 A",
+      "direction": "power",
+      "connector": "33P hitam",
+      "source": "BPR",
+      "page": 26,
+      "status": "OEM transcription",
+      "note": ""
+    },
+    {
+      "pin": "A4",
+      "label": "BATT",
+      "wire": "Bl",
+      "function": "Jalur suplai/kontak",
+      "direction": "power",
+      "connector": "33P hitam",
+      "source": "BPR",
+      "page": 26,
+      "status": "OEM transcription",
+      "note": ""
+    },
+    {
+      "pin": "A5",
+      "label": "F-PUMP",
+      "wire": "Br/Bl",
+      "function": "Kontrol pompa bahan bakar",
+      "direction": "output",
+      "connector": "33P hitam",
+      "source": "BPR",
+      "page": 26,
+      "status": "OEM transcription",
+      "note": ""
+    },
+    {
+      "pin": "A6",
+      "label": "INJ",
+      "wire": "P/Bu",
+      "function": "Kontrol injektor",
+      "direction": "output",
+      "connector": "33P hitam",
+      "source": "BPR",
+      "page": 26,
+      "status": "OEM transcription",
+      "note": ""
+    },
+    {
+      "pin": "A7",
+      "label": null,
+      "wire": null,
+      "function": null,
+      "direction": null,
+      "connector": "33P hitam",
+      "source": "BPR",
+      "page": 26,
+      "status": "Unknown",
+      "note": "Tidak diasumsikan NC"
+    },
+    {
+      "pin": "A8",
+      "label": "LG",
+      "wire": "G",
+      "function": "Ground sensor/switch",
+      "direction": "input",
+      "connector": "33P hitam",
+      "source": "BPR",
+      "page": 26,
+      "status": "OEM transcription",
+      "note": ""
+    },
+    {
+      "pin": "A9",
+      "label": "U-PHASE",
+      "wire": "W/R",
+      "function": "Jalur CKP (label U-PHASE pada BPR)",
+      "direction": "input",
+      "connector": "33P hitam",
+      "source": "BPR",
+      "page": 26,
+      "status": "OEM transcription",
+      "note": "Arah CKP/EOT rinci perlu verifikasi"
+    },
+    {
+      "pin": "A10",
+      "label": "SG",
+      "wire": "G/O",
+      "function": "Ground sensor TP/EOT",
+      "direction": "input",
+      "connector": "33P hitam",
+      "source": "BPR",
+      "page": 26,
+      "status": "OEM transcription",
+      "note": "Arah CKP/EOT rinci perlu verifikasi"
+    },
+    {
+      "pin": "A11",
+      "label": "VCC(5V)",
+      "wire": "Y/Bl",
+      "function": "Referensi sensor TP 5 V",
+      "direction": "power",
+      "connector": "33P hitam",
+      "source": "BPR",
+      "page": 26,
+      "status": "OEM transcription",
+      "note": ""
+    },
+    {
+      "pin": "A12",
+      "label": "SOLV",
+      "wire": "Y/O",
+      "function": "Katup solenoid peninggi stasioner",
+      "direction": "output",
+      "connector": "33P hitam",
+      "source": "BPR",
+      "page": 26,
+      "status": "OEM transcription",
+      "note": ""
+    },
+    {
+      "pin": "A13",
+      "label": "COMB-SW",
+      "wire": "R/Bl",
+      "function": "Jalur switch kombinasi",
+      "direction": "input",
+      "connector": "33P hitam",
+      "source": "BPR",
+      "page": 26,
+      "status": "OEM transcription",
+      "note": ""
+    },
+    {
+      "pin": "A14",
+      "label": null,
+      "wire": null,
+      "function": null,
+      "direction": null,
+      "connector": "33P hitam",
+      "source": "BPR",
+      "page": 26,
+      "status": "Unknown",
+      "note": "Tidak diasumsikan NC"
+    },
+    {
+      "pin": "A15",
+      "label": null,
+      "wire": null,
+      "function": null,
+      "direction": null,
+      "connector": "33P hitam",
+      "source": "BPR",
+      "page": 26,
+      "status": "Unknown",
+      "note": "Tidak diasumsikan NC"
+    },
+    {
+      "pin": "A16",
+      "label": "ENG-CHECK",
+      "wire": null,
+      "function": "Lampu MIL (kode warna tidak terbaca)",
+      "direction": "output",
+      "connector": "33P hitam",
+      "source": "BPR",
+      "page": 26,
+      "status": "OEM transcription",
+      "note": ""
+    },
+    {
+      "pin": "A17",
+      "label": "SS-SW",
+      "wire": "G/W",
+      "function": "Switch standar samping",
+      "direction": "input",
+      "connector": "33P hitam",
+      "source": "BPR",
+      "page": 26,
+      "status": "OEM transcription",
+      "note": ""
+    },
+    {
+      "pin": "A18",
+      "label": "SP-SENSOR",
+      "wire": "P/G",
+      "function": "Sinyal sensor VS",
+      "direction": "input",
+      "connector": "33P hitam",
+      "source": "BPR",
+      "page": 26,
+      "status": "OEM transcription",
+      "note": ""
+    },
+    {
+      "pin": "A19",
+      "label": "IHV",
+      "wire": "W/Bu",
+      "function": "Jalur CKP (label IHV)",
+      "direction": "input",
+      "connector": "33P hitam",
+      "source": "BPR",
+      "page": 26,
+      "status": "OEM transcription",
+      "note": ""
+    },
+    {
+      "pin": "A20",
+      "label": "PCB",
+      "wire": "Bu/Y",
+      "function": "Jalur CKP (label PCB)",
+      "direction": "input",
+      "connector": "33P hitam",
+      "source": "BPR",
+      "page": 26,
+      "status": "OEM transcription",
+      "note": ""
+    },
+    {
+      "pin": "A21",
+      "label": null,
+      "wire": null,
+      "function": null,
+      "direction": null,
+      "connector": "33P hitam",
+      "source": "BPR",
+      "page": 26,
+      "status": "Unknown",
+      "note": "Tidak diasumsikan NC"
+    },
+    {
+      "pin": "A22",
+      "label": "THR",
+      "wire": "W/R",
+      "function": "Sinyal sensor posisi throttle",
+      "direction": "input",
+      "connector": "33P hitam",
+      "source": "BPR",
+      "page": 26,
+      "status": "OEM transcription",
+      "note": ""
+    },
+    {
+      "pin": "A23",
+      "label": "IGN",
+      "wire": "Y/Bu",
+      "function": "Kontrol koil pengapian",
+      "direction": "output",
+      "connector": "33P hitam",
+      "source": "BPR",
+      "page": 26,
+      "status": "OEM transcription",
+      "note": ""
+    },
+    {
+      "pin": "A24",
+      "label": "S/RELAY",
+      "wire": "Y",
+      "function": "Kontrol relay starter/pengisian",
+      "direction": "output",
+      "connector": "33P hitam",
+      "source": "BPR",
+      "page": 26,
+      "status": "OEM transcription",
+      "note": ""
+    },
+    {
+      "pin": "A25",
+      "label": "K-LINE",
+      "wire": "O/W",
+      "function": "Komunikasi diagnostik DLC",
+      "direction": "comm",
+      "connector": "33P hitam",
+      "source": "BPR",
+      "page": 26,
+      "status": "OEM transcription",
+      "note": ""
+    },
+    {
+      "pin": "A26",
+      "label": "SCS",
+      "wire": "Br",
+      "function": "Service check signal DLC",
+      "direction": "comm",
+      "connector": "33P hitam",
+      "source": "BPR",
+      "page": 26,
+      "status": "OEM transcription",
+      "note": ""
+    },
+    {
+      "pin": "A27",
+      "label": "M-RELAY",
+      "wire": "G/W",
+      "function": "Kontrol relay utama",
+      "direction": "output",
+      "connector": "33P hitam",
+      "source": "BPR",
+      "page": 26,
+      "status": "OEM transcription",
+      "note": ""
+    },
+    {
+      "pin": "A28",
+      "label": null,
+      "wire": null,
+      "function": null,
+      "direction": null,
+      "connector": "33P hitam",
+      "source": "BPR",
+      "page": 26,
+      "status": "Unknown",
+      "note": "Tidak diasumsikan NC"
+    },
+    {
+      "pin": "A29",
+      "label": "ID-SW",
+      "wire": "Bl/G",
+      "function": "Switch idling stop",
+      "direction": "input",
+      "connector": "33P hitam",
+      "source": "BPR",
+      "page": 26,
+      "status": "OEM transcription",
+      "note": ""
+    },
+    {
+      "pin": "A30",
+      "label": "W-PHASE",
+      "wire": "W/Bl",
+      "function": "Jalur CKP (label W-PHASE pada BPR)",
+      "direction": "input",
+      "connector": "33P hitam",
+      "source": "BPR",
+      "page": 26,
+      "status": "OEM transcription",
+      "note": ""
+    },
+    {
+      "pin": "A31",
+      "label": "TO-SENSOR",
+      "wire": "P/W",
+      "function": "Sinyal suhu oli EOT",
+      "direction": "input",
+      "connector": "33P hitam",
+      "source": "BPR",
+      "page": 26,
+      "status": "OEM transcription",
+      "note": "Arah CKP/EOT rinci perlu verifikasi"
+    },
+    {
+      "pin": "A32",
+      "label": "O2-SENSOR",
+      "wire": "Bl/O",
+      "function": "Sinyal sensor O2 (sisi ECM)",
+      "direction": "input",
+      "connector": "33P hitam",
+      "source": "BPR",
+      "page": 26,
+      "status": "OEM transcription",
+      "note": ""
+    },
+    {
+      "pin": "A33",
+      "label": null,
+      "wire": null,
+      "function": null,
+      "direction": null,
+      "connector": "33P hitam",
+      "source": "BPR",
+      "page": 26,
+      "status": "Unknown",
+      "note": "Tidak diasumsikan NC"
+    },
+    {
+      "pin": "B1",
+      "label": null,
+      "wire": null,
+      "function": null,
+      "direction": null,
+      "connector": "7P cokelat",
+      "source": "BPR",
+      "page": 26,
+      "status": "Unknown",
+      "note": "Tidak diasumsikan NC"
+    },
+    {
+      "pin": "B2",
+      "label": null,
+      "wire": null,
+      "function": null,
+      "direction": null,
+      "connector": "7P cokelat",
+      "source": "BPR",
+      "page": 26,
+      "status": "Unknown",
+      "note": "Tidak diasumsikan NC"
+    },
+    {
+      "pin": "B3",
+      "label": "P(+)",
+      "wire": "R/Bl",
+      "function": "Suplai dari relay transfer",
+      "direction": "power",
+      "connector": "7P cokelat",
+      "source": "BPR",
+      "page": 26,
+      "status": "OEM transcription",
+      "note": ""
+    },
+    {
+      "pin": "B4",
+      "label": null,
+      "wire": null,
+      "function": null,
+      "direction": null,
+      "connector": "7P cokelat",
+      "source": "BPR",
+      "page": 26,
+      "status": "Unknown",
+      "note": "Tidak diasumsikan NC"
+    },
+    {
+      "pin": "B5",
+      "label": null,
+      "wire": null,
+      "function": null,
+      "direction": null,
+      "connector": "7P cokelat",
+      "source": "BPR",
+      "page": 26,
+      "status": "Unknown",
+      "note": "Tidak diasumsikan NC"
+    },
+    {
+      "pin": "B6",
+      "label": "N(-)",
+      "wire": "G",
+      "function": "Massa daya ECM",
+      "direction": "power",
+      "connector": "7P cokelat",
+      "source": "BPR",
+      "page": 26,
+      "status": "OEM transcription",
+      "note": ""
+    },
+    {
+      "pin": "B7",
+      "label": null,
+      "wire": null,
+      "function": null,
+      "direction": null,
+      "connector": "7P cokelat",
+      "source": "BPR",
+      "page": 26,
+      "status": "Unknown",
+      "note": "Tidak diasumsikan NC"
+    }
+  ],
+  "wires": [
+    {
+      "component": "ecm",
+      "color": "G",
+      "endpoint": "A1",
+      "function": "P-GND",
+      "source": "BPR",
+      "page": 26,
+      "status": "OEM",
+      "notes": ""
+    },
+    {
+      "component": "ecm",
+      "color": "Br/Bl",
+      "endpoint": "A2",
+      "function": "VOUT",
+      "source": "BPR",
+      "page": 26,
+      "status": "OEM",
+      "notes": "Arah CKP/EOT rinci perlu verifikasi"
+    },
+    {
+      "component": "ecm",
+      "color": "R/W",
+      "endpoint": "A3",
+      "function": "B-CUT",
+      "source": "BPR",
+      "page": 26,
+      "status": "OEM",
+      "notes": ""
+    },
+    {
+      "component": "ecm",
+      "color": "Bl",
+      "endpoint": "A4",
+      "function": "BATT",
+      "source": "BPR",
+      "page": 26,
+      "status": "OEM",
+      "notes": ""
+    },
+    {
+      "component": "ecm",
+      "color": "Br/Bl",
+      "endpoint": "A5",
+      "function": "F-PUMP",
+      "source": "BPR",
+      "page": 26,
+      "status": "OEM",
+      "notes": ""
+    },
+    {
+      "component": "ecm",
+      "color": "P/Bu",
+      "endpoint": "A6",
+      "function": "INJ",
+      "source": "BPR",
+      "page": 26,
+      "status": "OEM",
+      "notes": ""
+    },
+    {
+      "component": "ecm",
+      "color": "G",
+      "endpoint": "A8",
+      "function": "LG",
+      "source": "BPR",
+      "page": 26,
+      "status": "OEM",
+      "notes": ""
+    },
+    {
+      "component": "ecm",
+      "color": "W/R",
+      "endpoint": "A9",
+      "function": "U-PHASE",
+      "source": "BPR",
+      "page": 26,
+      "status": "OEM",
+      "notes": "Arah CKP/EOT rinci perlu verifikasi"
+    },
+    {
+      "component": "ecm",
+      "color": "G/O",
+      "endpoint": "A10",
+      "function": "SG",
+      "source": "BPR",
+      "page": 26,
+      "status": "OEM",
+      "notes": "Arah CKP/EOT rinci perlu verifikasi"
+    },
+    {
+      "component": "ecm",
+      "color": "Y/Bl",
+      "endpoint": "A11",
+      "function": "VCC(5V)",
+      "source": "BPR",
+      "page": 26,
+      "status": "OEM",
+      "notes": ""
+    },
+    {
+      "component": "ecm",
+      "color": "Y/O",
+      "endpoint": "A12",
+      "function": "SOLV",
+      "source": "BPR",
+      "page": 26,
+      "status": "OEM",
+      "notes": ""
+    },
+    {
+      "component": "ecm",
+      "color": "R/Bl",
+      "endpoint": "A13",
+      "function": "COMB-SW",
+      "source": "BPR",
+      "page": 26,
+      "status": "OEM",
+      "notes": ""
+    },
+    {
+      "component": "ecm",
+      "color": "G/W",
+      "endpoint": "A17",
+      "function": "SS-SW",
+      "source": "BPR",
+      "page": 26,
+      "status": "OEM",
+      "notes": ""
+    },
+    {
+      "component": "ecm",
+      "color": "P/G",
+      "endpoint": "A18",
+      "function": "SP-SENSOR",
+      "source": "BPR",
+      "page": 26,
+      "status": "OEM",
+      "notes": ""
+    },
+    {
+      "component": "ecm",
+      "color": "W/Bu",
+      "endpoint": "A19",
+      "function": "IHV",
+      "source": "BPR",
+      "page": 26,
+      "status": "OEM",
+      "notes": ""
+    },
+    {
+      "component": "ecm",
+      "color": "Bu/Y",
+      "endpoint": "A20",
+      "function": "PCB",
+      "source": "BPR",
+      "page": 26,
+      "status": "OEM",
+      "notes": ""
+    },
+    {
+      "component": "ecm",
+      "color": "W/R",
+      "endpoint": "A22",
+      "function": "THR",
+      "source": "BPR",
+      "page": 26,
+      "status": "OEM",
+      "notes": ""
+    },
+    {
+      "component": "ecm",
+      "color": "Y/Bu",
+      "endpoint": "A23",
+      "function": "IGN",
+      "source": "BPR",
+      "page": 26,
+      "status": "OEM",
+      "notes": ""
+    },
+    {
+      "component": "ecm",
+      "color": "Y",
+      "endpoint": "A24",
+      "function": "S/RELAY",
+      "source": "BPR",
+      "page": 26,
+      "status": "OEM",
+      "notes": ""
+    },
+    {
+      "component": "ecm",
+      "color": "O/W",
+      "endpoint": "A25",
+      "function": "K-LINE",
+      "source": "BPR",
+      "page": 26,
+      "status": "OEM",
+      "notes": ""
+    },
+    {
+      "component": "ecm",
+      "color": "Br",
+      "endpoint": "A26",
+      "function": "SCS",
+      "source": "BPR",
+      "page": 26,
+      "status": "OEM",
+      "notes": ""
+    },
+    {
+      "component": "ecm",
+      "color": "G/W",
+      "endpoint": "A27",
+      "function": "M-RELAY",
+      "source": "BPR",
+      "page": 26,
+      "status": "OEM",
+      "notes": ""
+    },
+    {
+      "component": "ecm",
+      "color": "Bl/G",
+      "endpoint": "A29",
+      "function": "ID-SW",
+      "source": "BPR",
+      "page": 26,
+      "status": "OEM",
+      "notes": ""
+    },
+    {
+      "component": "ecm",
+      "color": "W/Bl",
+      "endpoint": "A30",
+      "function": "W-PHASE",
+      "source": "BPR",
+      "page": 26,
+      "status": "OEM",
+      "notes": ""
+    },
+    {
+      "component": "ecm",
+      "color": "P/W",
+      "endpoint": "A31",
+      "function": "TO-SENSOR",
+      "source": "BPR",
+      "page": 26,
+      "status": "OEM",
+      "notes": "Arah CKP/EOT rinci perlu verifikasi"
+    },
+    {
+      "component": "ecm",
+      "color": "Bl/O",
+      "endpoint": "A32",
+      "function": "O2-SENSOR",
+      "source": "BPR",
+      "page": 26,
+      "status": "OEM",
+      "notes": ""
+    },
+    {
+      "component": "ecm",
+      "color": "R/Bl",
+      "endpoint": "B3",
+      "function": "P(+)",
+      "source": "BPR",
+      "page": 26,
+      "status": "OEM",
+      "notes": ""
+    },
+    {
+      "component": "ecm",
+      "color": "G",
+      "endpoint": "B6",
+      "function": "N(-)",
+      "source": "BPR",
+      "page": 26,
+      "status": "OEM",
+      "notes": ""
+    },
+    {
+      "component": "eot",
+      "color": "G/O",
+      "endpoint": "ECM A10",
+      "function": "Salah satu jalur sensor EOT",
+      "source": "BPR",
+      "page": 32,
+      "status": "OEM",
+      "notes": "Diagram detail dan ringkasan berbeda; polaritas jangan diasumsikan."
+    },
+    {
+      "component": "eot",
+      "color": "P/W",
+      "endpoint": "ECM A31",
+      "function": "Jalur sensor EOT",
+      "source": "BPR",
+      "page": 32,
+      "status": "OEM",
+      "notes": "Cocokkan diagram p26."
+    },
+    {
+      "component": "tb",
+      "color": "Y/Bl",
+      "endpoint": "ECM A11",
+      "function": "Referensi 5 V",
+      "source": "BPR",
+      "page": 34,
+      "status": "OEM",
+      "notes": ""
+    },
+    {
+      "component": "tb",
+      "color": "W/R",
+      "endpoint": "ECM A22",
+      "function": "Output TP",
+      "source": "BPR",
+      "page": 34,
+      "status": "OEM",
+      "notes": ""
+    },
+    {
+      "component": "tb",
+      "color": "G/O",
+      "endpoint": "ECM A10",
+      "function": "Ground sensor",
+      "source": "BPR",
+      "page": 34,
+      "status": "OEM",
+      "notes": ""
+    },
+    {
+      "component": "vs",
+      "color": "Bl/W",
+      "endpoint": "Kotak sekring/relay",
+      "function": "Suplai aki",
+      "source": "BPR",
+      "page": 37,
+      "status": "OEM",
+      "notes": ""
+    },
+    {
+      "component": "vs",
+      "color": "P/G",
+      "endpoint": "ECM A18",
+      "function": "Sinyal VS",
+      "source": "BPR",
+      "page": 37,
+      "status": "OEM",
+      "notes": ""
+    },
+    {
+      "component": "vs",
+      "color": "G",
+      "endpoint": "ECM ground",
+      "function": "Ground",
+      "source": "BPR",
+      "page": 37,
+      "status": "OEM",
+      "notes": ""
+    },
+    {
+      "component": "injector",
+      "color": "Bl/W",
+      "endpoint": "Relay utama",
+      "function": "Suplai aki",
+      "source": "BPR",
+      "page": 39,
+      "status": "OEM",
+      "notes": ""
+    },
+    {
+      "component": "injector",
+      "color": "P/Bu",
+      "endpoint": "ECM A6",
+      "function": "Kontrol injeksi",
+      "source": "BPR",
+      "page": 39,
+      "status": "OEM",
+      "notes": ""
+    },
+    {
+      "component": "ckp",
+      "color": "Br/Bl",
+      "endpoint": "ECM A2",
+      "function": "VOUT",
+      "source": "BPR",
+      "page": 43,
+      "status": "OEM",
+      "notes": ""
+    },
+    {
+      "component": "ckp",
+      "color": "G",
+      "endpoint": "ECM A1",
+      "function": "P-GND",
+      "source": "BPR",
+      "page": 43,
+      "status": "OEM",
+      "notes": ""
+    },
+    {
+      "component": "ckp",
+      "color": "Bu/Y",
+      "endpoint": "ECM A20",
+      "function": "PCB",
+      "source": "BPR",
+      "page": 43,
+      "status": "OEM",
+      "notes": ""
+    },
+    {
+      "component": "ckp",
+      "color": "W/R",
+      "endpoint": "ECM A9",
+      "function": "IHU",
+      "source": "BPR",
+      "page": 43,
+      "status": "OEM",
+      "notes": ""
+    },
+    {
+      "component": "ckp",
+      "color": "W/Bu",
+      "endpoint": "ECM A19",
+      "function": "IHV",
+      "source": "BPR",
+      "page": 43,
+      "status": "OEM",
+      "notes": ""
+    },
+    {
+      "component": "ckp",
+      "color": "W/Bl",
+      "endpoint": "ECM A30",
+      "function": "IHW",
+      "source": "BPR",
+      "page": 43,
+      "status": "OEM",
+      "notes": ""
+    },
+    {
+      "component": "stator",
+      "color": "R/Bu",
+      "endpoint": "ECM 7P (pin belum terverifikasi)",
+      "function": "Fasa ACG",
+      "source": "BPR",
+      "page": 71,
+      "status": "OEM",
+      "notes": ""
+    },
+    {
+      "component": "stator",
+      "color": "R/Y",
+      "endpoint": "ECM 7P (pin belum terverifikasi)",
+      "function": "Fasa ACG",
+      "source": "BPR",
+      "page": 71,
+      "status": "OEM",
+      "notes": ""
+    },
+    {
+      "component": "stator",
+      "color": "R/W",
+      "endpoint": "ECM 7P (pin belum terverifikasi)",
+      "function": "Fasa ACG",
+      "source": "BPR",
+      "page": 71,
+      "status": "OEM",
+      "notes": ""
+    },
+    {
+      "component": "starter_relay",
+      "color": "Y",
+      "endpoint": "ECM A24",
+      "function": "Kontrol relay",
+      "source": "BPR",
+      "page": 71,
+      "status": "OEM",
+      "notes": ""
+    },
+    {
+      "component": "starter_relay",
+      "color": "R/Bl",
+      "endpoint": "ECM B3",
+      "function": "Jalur daya transfer",
+      "source": "BPR",
+      "page": 71,
+      "status": "OEM",
+      "notes": ""
+    },
+    {
+      "component": "main_relay",
+      "color": "G/W",
+      "endpoint": "ECM A27",
+      "function": "Kontrol relay utama",
+      "source": "BPR",
+      "page": 71,
+      "status": "OEM",
+      "notes": ""
+    },
+    {
+      "component": "main_relay",
+      "color": "Bl",
+      "endpoint": "Kontak",
+      "function": "Kumparan",
+      "source": "BPR",
+      "page": 71,
+      "status": "OEM",
+      "notes": ""
+    },
+    {
+      "component": "battery",
+      "color": "G",
+      "endpoint": "massa/ECM",
+      "function": "Negatif",
+      "source": "BPR",
+      "page": 71,
+      "status": "OEM",
+      "notes": ""
+    },
+    {
+      "component": "battery",
+      "color": "R",
+      "endpoint": "sekring 25 A/5 A",
+      "function": "Positif",
+      "source": "BPR",
+      "page": 71,
+      "status": "OEM",
+      "notes": ""
+    },
+    {
+      "component": "fuse5",
+      "color": "R/W",
+      "endpoint": "ECM A3",
+      "function": "B-CUT",
+      "source": "BPR",
+      "page": 71,
+      "status": "OEM",
+      "notes": ""
+    },
+    {
+      "component": "iss_switch",
+      "color": "Bl/G",
+      "endpoint": "ECM A29",
+      "function": "Input ISS",
+      "source": "BPR",
+      "page": 48,
+      "status": "OEM",
+      "notes": ""
+    },
+    {
+      "component": "stand",
+      "color": "G/W",
+      "endpoint": "ECM A17",
+      "function": "Input side stand",
+      "source": "BPR",
+      "page": 26,
+      "status": "OEM",
+      "notes": ""
+    },
+    {
+      "component": "o2",
+      "color": "Bl/O",
+      "endpoint": "ECM A32",
+      "function": "Sinyal O2",
+      "source": "BPR",
+      "page": 26,
+      "status": "OEM",
+      "notes": ""
+    }
+  ],
+  "specs": [
+    {
+      "id": "battV",
+      "component": "battery",
+      "name": "Tegangan nominal",
+      "unit": "V",
+      "min": null,
+      "max": null,
+      "nominal": 12,
+      "source": "BPR",
+      "page": 9,
+      "condition": "",
+      "status": "OEM",
+      "note": "",
+      "strict": null
+    },
+    {
+      "id": "battAh",
+      "component": "battery",
+      "name": "Kapasitas nominal",
+      "unit": "Ah",
+      "min": null,
+      "max": null,
+      "nominal": 5,
+      "source": "BPR",
+      "page": 9,
+      "condition": "",
+      "status": "OEM",
+      "note": "",
+      "strict": null
+    },
+    {
+      "id": "battfull",
+      "component": "battery",
+      "name": "Aki terisi penuh",
+      "unit": "V",
+      "min": 12.8,
+      "max": null,
+      "nominal": null,
+      "source": "BPR",
+      "page": 9,
+      "condition": "Tegangan aki penuh; bukan tegangan charging",
+      "status": "OEM",
+      "note": "",
+      "strict": "min"
+    },
+    {
+      "id": "battrecharge",
+      "component": "battery",
+      "name": "Ambang perlu isi ulang",
+      "unit": "V",
+      "min": null,
+      "max": 12.3,
+      "nominal": null,
+      "source": "BPR",
+      "page": 9,
+      "condition": "Di bawah ambang perlu isi ulang",
+      "status": "OEM",
+      "note": "Ini ambang tindakan, bukan rentang normal.",
+      "strict": "max"
+    },
+    {
+      "id": "leak",
+      "component": "battery",
+      "name": "Arus kebocoran maksimum",
+      "unit": "mA",
+      "min": 0,
+      "max": 0.01,
+      "nominal": null,
+      "source": "BPR",
+      "page": 9,
+      "condition": "Kondisi pengujian sesuai BPR; bukan arus total saat kontak ON.",
+      "status": "OEM",
+      "note": "Nilai tercetak pada BPR, pastikan alat dan metode sesuai manual.",
+      "strict": null
+    },
+    {
+      "id": "chargeI",
+      "component": "battery",
+      "name": "Arus pengisian normal eksternal",
+      "unit": "A",
+      "min": null,
+      "max": null,
+      "nominal": 0.5,
+      "source": "BPR",
+      "page": 9,
+      "condition": "5–10 jam; ikuti petunjuk charger dan baterai aktual.",
+      "status": "OEM",
+      "note": "",
+      "strict": null
+    },
+    {
+      "id": "chargeQuick",
+      "component": "battery",
+      "name": "Arus pengisian cepat eksternal",
+      "unit": "A",
+      "min": null,
+      "max": null,
+      "nominal": 5,
+      "source": "BPR",
+      "page": 9,
+      "condition": "0,5 jam tercetak di BPR",
+      "status": "OEM",
+      "note": "Bukan rekomendasi penggunaan rutin; cocokkan instruksi pabrikan aki.",
+      "strict": null
+    },
+    {
+      "id": "altPower",
+      "component": "stator",
+      "name": "Kapasitas alternator",
+      "unit": "W",
+      "min": null,
+      "max": null,
+      "nominal": 140,
+      "source": "BPR",
+      "page": 9,
+      "condition": "Pada 5.000 rpm; bukan daya tersedia untuk lampu pada idle.",
+      "status": "OEM",
+      "note": "",
+      "strict": null
+    },
+    {
+      "id": "statorR",
+      "component": "stator",
+      "name": "Resistansi kumparan",
+      "unit": "Ω",
+      "min": 0.08,
+      "max": 0.25,
+      "nominal": null,
+      "source": "BPR",
+      "page": 46,
+      "condition": "20 °C; kontak OFF dan ECM 7P terlepas. Kurangi resistansi probe.",
+      "status": "OEM",
+      "note": "Salah satu pasangan warna pada teks berbeda dari diagram; jangan jadikan pinout bench test.",
+      "strict": null
+    },
+    {
+      "id": "ckp",
+      "component": "ckp",
+      "name": "CKP sisi kabel bodi",
+      "unit": "V",
+      "min": 5,
+      "max": 10,
+      "nominal": null,
+      "source": "BPR",
+      "page": 43,
+      "condition": "Kontak ON, 6P hitam CKP terlepas, W/R, W/Bu, W/Bl, Bu/Y terhadap massa.",
+      "status": "OEM",
+      "note": "",
+      "strict": null
+    },
+    {
+      "id": "ckpSupply",
+      "component": "ckp",
+      "name": "Suplai CKP",
+      "unit": "V",
+      "min": null,
+      "max": null,
+      "nominal": null,
+      "source": "BPR",
+      "page": 43,
+      "condition": "Br/Bl (+) ke G (−); diharapkan tegangan aki, bukan 5 V tetap.",
+      "status": "OEM",
+      "note": "",
+      "strict": null
+    },
+    {
+      "id": "eotR",
+      "component": "eot",
+      "name": "Tahanan EOT",
+      "unit": "kΩ",
+      "min": 2.5,
+      "max": 2.8,
+      "nominal": null,
+      "source": "BPR",
+      "page": 32,
+      "condition": "20 °C; sensor dilepas, G/O–P/W.",
+      "status": "OEM",
+      "note": "",
+      "strict": null
+    },
+    {
+      "id": "tpV",
+      "component": "tb",
+      "name": "Tegangan referensi TP",
+      "unit": "V",
+      "min": 4.75,
+      "max": 5.25,
+      "nominal": null,
+      "source": "BPR",
+      "page": 34,
+      "condition": "Kontak ON, 3P lepas, Y/Bl (+) terhadap G/O (−), sisi harness.",
+      "status": "OEM",
+      "note": "",
+      "strict": null
+    },
+    {
+      "id": "tpR",
+      "component": "tb",
+      "name": "Tahanan TP",
+      "unit": "kΩ",
+      "min": 0.5,
+      "max": 1.5,
+      "nominal": null,
+      "source": "BPR",
+      "page": 36,
+      "condition": "20 °C; sisi sensor, G/O–W/R; ikuti posisi pengujian manual.",
+      "status": "OEM",
+      "note": "",
+      "strict": null
+    },
+    {
+      "id": "vsV",
+      "component": "vs",
+      "name": "Suplai sensor VS",
+      "unit": "V",
+      "min": null,
+      "max": null,
+      "nominal": null,
+      "source": "BPR",
+      "page": 37,
+      "condition": "3P hitam lepas, kontak ON, Bl/W (+)–G (−), diharapkan tegangan aki.",
+      "status": "OEM",
+      "note": "",
+      "strict": null
+    },
+    {
+      "id": "injV",
+      "component": "injector",
+      "name": "Suplai injektor",
+      "unit": "V",
+      "min": null,
+      "max": null,
+      "nominal": null,
+      "source": "BPR",
+      "page": 39,
+      "condition": "Kontak ON, 2P hitam lepas, Bl/W ke massa; diharapkan tegangan aki.",
+      "status": "OEM",
+      "note": "",
+      "strict": null
+    },
+    {
+      "id": "injR",
+      "component": "injector",
+      "name": "Tahanan injektor",
+      "unit": "Ω",
+      "min": 11,
+      "max": 13,
+      "nominal": null,
+      "source": "BPR",
+      "page": 40,
+      "condition": "Kontak OFF; sisi injektor, 24 °C.",
+      "status": "OEM",
+      "note": "",
+      "strict": null
+    },
+    {
+      "id": "ignPeak",
+      "component": "coil",
+      "name": "Tegangan puncak primer koil",
+      "unit": "V",
+      "min": 100,
+      "max": null,
+      "nominal": null,
+      "source": "BPR",
+      "page": 7,
+      "condition": "Pengukuran tegangan puncak dengan prosedur/peralatan BPR; bukan DC supply.",
+      "status": "OEM",
+      "note": "",
+      "strict": null
+    },
+    {
+      "id": "ckpPeak",
+      "component": "ckp",
+      "name": "Tegangan puncak CKP",
+      "unit": "V",
+      "min": 0.7,
+      "max": null,
+      "nominal": null,
+      "source": "BPR",
+      "page": 7,
+      "condition": "Tes peak voltage sesuai BPR; bukan suplai CKP 5–10 V.",
+      "status": "OEM",
+      "note": "",
+      "strict": null
+    },
+    {
+      "id": "plugGap",
+      "component": "sparkplug",
+      "name": "Celah elektroda busi",
+      "unit": "mm",
+      "min": 0.8,
+      "max": 0.9,
+      "nominal": null,
+      "source": "BPR",
+      "page": 7,
+      "condition": "",
+      "status": "OEM",
+      "note": "",
+      "strict": null
+    },
+    {
+      "id": "ignTiming",
+      "component": "coil",
+      "name": "Waktu pengapian standar",
+      "unit": "° BTDC",
+      "min": null,
+      "max": null,
+      "nominal": 7,
+      "source": "BPR",
+      "page": 7,
+      "condition": "Pada idle; bukan seluruh map ignition.",
+      "status": "OEM",
+      "note": "",
+      "strict": null
+    },
+    {
+      "id": "idle",
+      "component": "engine",
+      "name": "Kecepatan idle standar",
+      "unit": "rpm",
+      "min": 1600,
+      "max": 1800,
+      "nominal": 1700,
+      "source": "BPR",
+      "page": 7,
+      "condition": "",
+      "status": "OEM",
+      "note": "",
+      "strict": null
+    },
+    {
+      "id": "freeplay",
+      "component": "tb",
+      "name": "Gerak bebas grip gas",
+      "unit": "mm",
+      "min": 2,
+      "max": 6,
+      "nominal": null,
+      "source": "BPR",
+      "page": 7,
+      "condition": "",
+      "status": "OEM",
+      "note": "",
+      "strict": null
+    },
+    {
+      "id": "fuelPressure",
+      "component": "pump",
+      "name": "Tekanan bahan bakar",
+      "unit": "kPa",
+      "min": 263,
+      "max": 316,
+      "nominal": null,
+      "source": "BPR",
+      "page": 73,
+      "condition": "Uji tekanan pada kondisi manual; BPR p7/p73.",
+      "status": "OEM",
+      "note": "",
+      "strict": null
+    },
+    {
+      "id": "fuelFlow",
+      "component": "pump",
+      "name": "Aliran bahan bakar minimum",
+      "unit": "cm³/10 s",
+      "min": 82,
+      "max": null,
+      "nominal": null,
+      "source": "BPR",
+      "page": 73,
+      "condition": "Tes aliran dengan level bensin sesuai BPR p73; bukan kapasitas injektor.",
+      "status": "OEM",
+      "note": "",
+      "strict": null
+    },
+    {
+      "id": "issSpeed",
+      "component": "iss_switch",
+      "name": "Riwayat kecepatan aktivasi ISS",
+      "unit": "km/j",
+      "min": 10,
+      "max": null,
+      "nominal": null,
+      "source": "BPR",
+      "page": 48,
+      "condition": "Mesin panas; motor pernah berjalan di atas 10 km/j; gas tertutup ketika berhenti.",
+      "status": "OEM",
+      "note": "",
+      "strict": "min"
+    },
+    {
+      "id": "issStop",
+      "component": "iss_switch",
+      "name": "Waktu berhenti untuk ISS",
+      "unit": "s",
+      "min": 3,
+      "max": null,
+      "nominal": null,
+      "source": "BPR",
+      "page": 48,
+      "condition": "Syarat lain ISS terpenuhi.",
+      "status": "OEM",
+      "note": "",
+      "strict": "min"
+    },
+    {
+      "id": "head",
+      "component": "headbulb",
+      "name": "Bohlam lampu dekat",
+      "unit": "W",
+      "min": null,
+      "max": null,
+      "nominal": 35,
+      "source": "BPR",
+      "page": 10,
+      "condition": "Rating per bohlam @12 V; jumlah 1",
+      "status": "OEM",
+      "note": "",
+      "strict": null
+    },
+    {
+      "id": "headI",
+      "component": "headbulb",
+      "name": "Bohlam lampu dekat — arus hitung",
+      "unit": "A",
+      "min": null,
+      "max": null,
+      "nominal": 2.9167,
+      "source": "BPR",
+      "page": 10,
+      "condition": "P/V per bohlam pada 12 V",
+      "status": "Derived",
+      "note": "Bukan arus terukur, toleransi, atau arus inrush.",
+      "strict": null
+    },
+    {
+      "id": "headR",
+      "component": "headbulb",
+      "name": "Bohlam lampu dekat — resistansi efektif panas",
+      "unit": "Ω",
+      "min": null,
+      "max": null,
+      "nominal": 4.114,
+      "source": "BPR",
+      "page": 10,
+      "condition": "V²/P per filamen @12 V",
+      "status": "Derived",
+      "note": "Bukan resistansi dingin yang diukur ohmmeter.",
+      "strict": null
+    },
+    {
+      "id": "high",
+      "component": "headbulb",
+      "name": "Bohlam lampu jauh",
+      "unit": "W",
+      "min": null,
+      "max": null,
+      "nominal": 35,
+      "source": "BPR",
+      "page": 10,
+      "condition": "Rating per bohlam @12 V; jumlah 1",
+      "status": "OEM",
+      "note": "",
+      "strict": null
+    },
+    {
+      "id": "highI",
+      "component": "headbulb",
+      "name": "Bohlam lampu jauh — arus hitung",
+      "unit": "A",
+      "min": null,
+      "max": null,
+      "nominal": 2.9167,
+      "source": "BPR",
+      "page": 10,
+      "condition": "P/V per bohlam pada 12 V",
+      "status": "Derived",
+      "note": "Bukan arus terukur, toleransi, atau arus inrush.",
+      "strict": null
+    },
+    {
+      "id": "highR",
+      "component": "headbulb",
+      "name": "Bohlam lampu jauh — resistansi efektif panas",
+      "unit": "Ω",
+      "min": null,
+      "max": null,
+      "nominal": 4.114,
+      "source": "BPR",
+      "page": 10,
+      "condition": "V²/P per filamen @12 V",
+      "status": "Derived",
+      "note": "Bukan resistansi dingin yang diukur ohmmeter.",
+      "strict": null
+    },
+    {
+      "id": "pos",
+      "component": "positionbulb",
+      "name": "Senja",
+      "unit": "W",
+      "min": null,
+      "max": null,
+      "nominal": 3.4,
+      "source": "BPR",
+      "page": 10,
+      "condition": "Rating per bohlam @12 V; jumlah 2",
+      "status": "OEM",
+      "note": "",
+      "strict": null
+    },
+    {
+      "id": "posI",
+      "component": "positionbulb",
+      "name": "Senja — arus hitung",
+      "unit": "A",
+      "min": null,
+      "max": null,
+      "nominal": 0.2833,
+      "source": "BPR",
+      "page": 10,
+      "condition": "P/V per bohlam pada 12 V",
+      "status": "Derived",
+      "note": "Bukan arus terukur, toleransi, atau arus inrush.",
+      "strict": null
+    },
+    {
+      "id": "posR",
+      "component": "positionbulb",
+      "name": "Senja — resistansi efektif panas",
+      "unit": "Ω",
+      "min": null,
+      "max": null,
+      "nominal": 42.353,
+      "source": "BPR",
+      "page": 10,
+      "condition": "V²/P per filamen @12 V",
+      "status": "Derived",
+      "note": "Bukan resistansi dingin yang diukur ohmmeter.",
+      "strict": null
+    },
+    {
+      "id": "tailP",
+      "component": "tailbulb",
+      "name": "Lampu posisi belakang",
+      "unit": "W",
+      "min": null,
+      "max": null,
+      "nominal": 5,
+      "source": "BPR",
+      "page": 10,
+      "condition": "Rating per bohlam @12 V; jumlah 1",
+      "status": "OEM",
+      "note": "",
+      "strict": null
+    },
+    {
+      "id": "tailPI",
+      "component": "tailbulb",
+      "name": "Lampu posisi belakang — arus hitung",
+      "unit": "A",
+      "min": null,
+      "max": null,
+      "nominal": 0.4167,
+      "source": "BPR",
+      "page": 10,
+      "condition": "P/V per bohlam pada 12 V",
+      "status": "Derived",
+      "note": "Bukan arus terukur, toleransi, atau arus inrush.",
+      "strict": null
+    },
+    {
+      "id": "tailPR",
+      "component": "tailbulb",
+      "name": "Lampu posisi belakang — resistansi efektif panas",
+      "unit": "Ω",
+      "min": null,
+      "max": null,
+      "nominal": 28.8,
+      "source": "BPR",
+      "page": 10,
+      "condition": "V²/P per filamen @12 V",
+      "status": "Derived",
+      "note": "Bukan resistansi dingin yang diukur ohmmeter.",
+      "strict": null
+    },
+    {
+      "id": "brakeP",
+      "component": "tailbulb",
+      "name": "Lampu rem",
+      "unit": "W",
+      "min": null,
+      "max": null,
+      "nominal": 18,
+      "source": "BPR",
+      "page": 10,
+      "condition": "Rating per bohlam @12 V; jumlah 1",
+      "status": "OEM",
+      "note": "",
+      "strict": null
+    },
+    {
+      "id": "brakePI",
+      "component": "tailbulb",
+      "name": "Lampu rem — arus hitung",
+      "unit": "A",
+      "min": null,
+      "max": null,
+      "nominal": 1.5,
+      "source": "BPR",
+      "page": 10,
+      "condition": "P/V per bohlam pada 12 V",
+      "status": "Derived",
+      "note": "Bukan arus terukur, toleransi, atau arus inrush.",
+      "strict": null
+    },
+    {
+      "id": "brakePR",
+      "component": "tailbulb",
+      "name": "Lampu rem — resistansi efektif panas",
+      "unit": "Ω",
+      "min": null,
+      "max": null,
+      "nominal": 8.0,
+      "source": "BPR",
+      "page": 10,
+      "condition": "V²/P per filamen @12 V",
+      "status": "Derived",
+      "note": "Bukan resistansi dingin yang diukur ohmmeter.",
+      "strict": null
+    },
+    {
+      "id": "frontTurn",
+      "component": "turnbulb",
+      "name": "Sein depan",
+      "unit": "W",
+      "min": null,
+      "max": null,
+      "nominal": 10,
+      "source": "BPR",
+      "page": 10,
+      "condition": "Rating per bohlam @12 V; jumlah 2",
+      "status": "OEM",
+      "note": "",
+      "strict": null
+    },
+    {
+      "id": "frontTurnI",
+      "component": "turnbulb",
+      "name": "Sein depan — arus hitung",
+      "unit": "A",
+      "min": null,
+      "max": null,
+      "nominal": 0.8333,
+      "source": "BPR",
+      "page": 10,
+      "condition": "P/V per bohlam pada 12 V",
+      "status": "Derived",
+      "note": "Bukan arus terukur, toleransi, atau arus inrush.",
+      "strict": null
+    },
+    {
+      "id": "frontTurnR",
+      "component": "turnbulb",
+      "name": "Sein depan — resistansi efektif panas",
+      "unit": "Ω",
+      "min": null,
+      "max": null,
+      "nominal": 14.4,
+      "source": "BPR",
+      "page": 10,
+      "condition": "V²/P per filamen @12 V",
+      "status": "Derived",
+      "note": "Bukan resistansi dingin yang diukur ohmmeter.",
+      "strict": null
+    },
+    {
+      "id": "rearTurn",
+      "component": "turnbulb",
+      "name": "Sein belakang",
+      "unit": "W",
+      "min": null,
+      "max": null,
+      "nominal": 10,
+      "source": "BPR",
+      "page": 10,
+      "condition": "Rating per bohlam @12 V; jumlah 2",
+      "status": "OEM",
+      "note": "",
+      "strict": null
+    },
+    {
+      "id": "rearTurnI",
+      "component": "turnbulb",
+      "name": "Sein belakang — arus hitung",
+      "unit": "A",
+      "min": null,
+      "max": null,
+      "nominal": 0.8333,
+      "source": "BPR",
+      "page": 10,
+      "condition": "P/V per bohlam pada 12 V",
+      "status": "Derived",
+      "note": "Bukan arus terukur, toleransi, atau arus inrush.",
+      "strict": null
+    },
+    {
+      "id": "rearTurnR",
+      "component": "turnbulb",
+      "name": "Sein belakang — resistansi efektif panas",
+      "unit": "Ω",
+      "min": null,
+      "max": null,
+      "nominal": 14.4,
+      "source": "BPR",
+      "page": 10,
+      "condition": "V²/P per filamen @12 V",
+      "status": "Derived",
+      "note": "Bukan resistansi dingin yang diukur ohmmeter.",
+      "strict": null
+    },
+    {
+      "id": "meterP",
+      "component": "meter_bulb",
+      "name": "Penerangan meter",
+      "unit": "W",
+      "min": null,
+      "max": null,
+      "nominal": 1.7,
+      "source": "BPR",
+      "page": 10,
+      "condition": "Rating per bohlam @12 V; jumlah 2",
+      "status": "OEM",
+      "note": "",
+      "strict": null
+    },
+    {
+      "id": "meterPI",
+      "component": "meter_bulb",
+      "name": "Penerangan meter — arus hitung",
+      "unit": "A",
+      "min": null,
+      "max": null,
+      "nominal": 0.1417,
+      "source": "BPR",
+      "page": 10,
+      "condition": "P/V per bohlam pada 12 V",
+      "status": "Derived",
+      "note": "Bukan arus terukur, toleransi, atau arus inrush.",
+      "strict": null
+    },
+    {
+      "id": "meterPR",
+      "component": "meter_bulb",
+      "name": "Penerangan meter — resistansi efektif panas",
+      "unit": "Ω",
+      "min": null,
+      "max": null,
+      "nominal": 84.706,
+      "source": "BPR",
+      "page": 10,
+      "condition": "V²/P per filamen @12 V",
+      "status": "Derived",
+      "note": "Bukan resistansi dingin yang diukur ohmmeter.",
+      "strict": null
+    },
+    {
+      "id": "hiBeam",
+      "component": "meter_bulb",
+      "name": "Indikator jauh",
+      "unit": "W",
+      "min": null,
+      "max": null,
+      "nominal": 1.7,
+      "source": "BPR",
+      "page": 10,
+      "condition": "Rating per bohlam @12 V; jumlah 1",
+      "status": "OEM",
+      "note": "",
+      "strict": null
+    },
+    {
+      "id": "hiBeamI",
+      "component": "meter_bulb",
+      "name": "Indikator jauh — arus hitung",
+      "unit": "A",
+      "min": null,
+      "max": null,
+      "nominal": 0.1417,
+      "source": "BPR",
+      "page": 10,
+      "condition": "P/V per bohlam pada 12 V",
+      "status": "Derived",
+      "note": "Bukan arus terukur, toleransi, atau arus inrush.",
+      "strict": null
+    },
+    {
+      "id": "hiBeamR",
+      "component": "meter_bulb",
+      "name": "Indikator jauh — resistansi efektif panas",
+      "unit": "Ω",
+      "min": null,
+      "max": null,
+      "nominal": 84.706,
+      "source": "BPR",
+      "page": 10,
+      "condition": "V²/P per filamen @12 V",
+      "status": "Derived",
+      "note": "Bukan resistansi dingin yang diukur ohmmeter.",
+      "strict": null
+    },
+    {
+      "id": "turnInd",
+      "component": "meter",
+      "name": "Indikator sein",
+      "unit": "W",
+      "min": null,
+      "max": null,
+      "nominal": 3.4,
+      "source": "BPR",
+      "page": 10,
+      "condition": "Rating per bohlam @12 V; jumlah 1",
+      "status": "OEM",
+      "note": "",
+      "strict": null
+    },
+    {
+      "id": "turnIndI",
+      "component": "meter",
+      "name": "Indikator sein — arus hitung",
+      "unit": "A",
+      "min": null,
+      "max": null,
+      "nominal": 0.2833,
+      "source": "BPR",
+      "page": 10,
+      "condition": "P/V per bohlam pada 12 V",
+      "status": "Derived",
+      "note": "Bukan arus terukur, toleransi, atau arus inrush.",
+      "strict": null
+    },
+    {
+      "id": "turnIndR",
+      "component": "meter",
+      "name": "Indikator sein — resistansi efektif panas",
+      "unit": "Ω",
+      "min": null,
+      "max": null,
+      "nominal": 42.353,
+      "source": "BPR",
+      "page": 10,
+      "condition": "V²/P per filamen @12 V",
+      "status": "Derived",
+      "note": "Bukan resistansi dingin yang diukur ohmmeter.",
+      "strict": null
+    },
+    {
+      "id": "milP",
+      "component": "meter_bulb",
+      "name": "MIL PGM-FI",
+      "unit": "W",
+      "min": null,
+      "max": null,
+      "nominal": 1.7,
+      "source": "BPR",
+      "page": 10,
+      "condition": "Rating per bohlam @12 V; jumlah 1",
+      "status": "OEM",
+      "note": "",
+      "strict": null
+    },
+    {
+      "id": "milPI",
+      "component": "meter_bulb",
+      "name": "MIL PGM-FI — arus hitung",
+      "unit": "A",
+      "min": null,
+      "max": null,
+      "nominal": 0.1417,
+      "source": "BPR",
+      "page": 10,
+      "condition": "P/V per bohlam pada 12 V",
+      "status": "Derived",
+      "note": "Bukan arus terukur, toleransi, atau arus inrush.",
+      "strict": null
+    },
+    {
+      "id": "milPR",
+      "component": "meter_bulb",
+      "name": "MIL PGM-FI — resistansi efektif panas",
+      "unit": "Ω",
+      "min": null,
+      "max": null,
+      "nominal": 84.706,
+      "source": "BPR",
+      "page": 10,
+      "condition": "V²/P per filamen @12 V",
+      "status": "Derived",
+      "note": "Bukan resistansi dingin yang diukur ohmmeter.",
+      "strict": null
+    },
+    {
+      "id": "main25",
+      "component": "fuse25",
+      "name": "Rating Sekring utama 1",
+      "unit": "A",
+      "min": null,
+      "max": null,
+      "nominal": 25,
+      "source": "BPR",
+      "page": 10,
+      "condition": "",
+      "status": "OEM",
+      "note": "Rating nominal, bukan arus putus instan atau ampacity kabel.",
+      "strict": null
+    },
+    {
+      "id": "main5",
+      "component": "fuse5",
+      "name": "Rating Sekring utama 2",
+      "unit": "A",
+      "min": null,
+      "max": null,
+      "nominal": 5,
+      "source": "BPR",
+      "page": 10,
+      "condition": "",
+      "status": "OEM",
+      "note": "Rating nominal, bukan arus putus instan atau ampacity kabel.",
+      "strict": null
+    },
+    {
+      "id": "spare5",
+      "component": "fuse5",
+      "name": "Rating Cadangan",
+      "unit": "A",
+      "min": null,
+      "max": null,
+      "nominal": 5,
+      "source": "BPR",
+      "page": 10,
+      "condition": "",
+      "status": "OEM",
+      "note": "Rating nominal, bukan arus putus instan atau ampacity kabel.",
+      "strict": null
+    },
+    {
+      "id": "aux10",
+      "component": "fuse10",
+      "name": "Rating Tambahan ×3",
+      "unit": "A",
+      "min": null,
+      "max": null,
+      "nominal": 10,
+      "source": "BPR",
+      "page": 10,
+      "condition": "",
+      "status": "OEM",
+      "note": "Rating nominal, bukan arus putus instan atau ampacity kabel.",
+      "strict": null
+    },
+    {
+      "id": "yuasaAh",
+      "component": "battery",
+      "name": "Kapasitas YTZ6V 10 jam",
+      "unit": "Ah",
+      "min": null,
+      "max": null,
+      "nominal": 5,
+      "source": "YUASA",
+      "page": 0,
+      "condition": "YTZ6V; dari pabrikan aki",
+      "status": "Manufacturer",
+      "note": "",
+      "strict": null
+    }
+  ],
+  "dtcs": [
+    {
+      "code": "7-1",
+      "component": "eot",
+      "unit": "V",
+      "condition": "< 0.07 V",
+      "cause": "Sinyal terlalu rendah",
+      "failsafe": "ECM mengganti nilai suhu dengan 100 °C; susah start dingin",
+      "source": "BPR",
+      "page": 31,
+      "threshold_v": 0.07,
+      "comparison": "lt"
+    },
+    {
+      "code": "7-2",
+      "component": "eot",
+      "unit": "V",
+      "condition": "> 4.93 V",
+      "cause": "Sinyal terlalu tinggi",
+      "failsafe": "ECM mengganti nilai suhu dengan 100 °C; susah start dingin",
+      "source": "BPR",
+      "page": 31,
+      "threshold_v": 4.93,
+      "comparison": "gt"
+    },
+    {
+      "code": "8-1",
+      "component": "tb",
+      "unit": "V",
+      "condition": "< 0.3 V",
+      "cause": "Sinyal terlalu rendah",
+      "failsafe": "0° throttle sebagai fail-safe; akselerasi buruk",
+      "source": "BPR",
+      "page": 31,
+      "threshold_v": 0.3,
+      "comparison": "lt"
+    },
+    {
+      "code": "8-2",
+      "component": "tb",
+      "unit": "V",
+      "condition": "> 4.93 V",
+      "cause": "Sinyal terlalu tinggi",
+      "failsafe": "0° throttle sebagai fail-safe; akselerasi buruk",
+      "source": "BPR",
+      "page": 31,
+      "threshold_v": 4.93,
+      "comparison": "gt"
+    },
+    {
+      "code": "11-1",
+      "component": "vs",
+      "unit": null,
+      "condition": "Diagnosis rangkaian; waktu deteksi tidak diketahui",
+      "cause": "Rangkaian VS",
+      "failsafe": "Mesin normal, ISS tidak berfungsi",
+      "source": "BPR",
+      "page": 31,
+      "threshold_v": null,
+      "comparison": null
+    },
+    {
+      "code": "12-1",
+      "component": "injector",
+      "unit": null,
+      "condition": "Diagnosis rangkaian; waktu deteksi tidak diketahui",
+      "cause": "Rangkaian injektor",
+      "failsafe": "Mesin tidak dapat start; injektor/pompa/koil dihentikan",
+      "source": "BPR",
+      "page": 31,
+      "threshold_v": null,
+      "comparison": null
+    },
+    {
+      "code": "21-1",
+      "component": "o2",
+      "unit": null,
+      "condition": "Diagnosis rangkaian; waktu deteksi tidak diketahui",
+      "cause": "Rangkaian O2",
+      "failsafe": "Mesin berjalan normal",
+      "source": "BPR",
+      "page": 31,
+      "threshold_v": null,
+      "comparison": null
+    },
+    {
+      "code": "33-2",
+      "component": "ecm",
+      "unit": null,
+      "condition": "Diagnosis rangkaian; waktu deteksi tidak diketahui",
+      "cause": "EEPROM ECM",
+      "failsafe": "Mesin mati/sulit dihidupkan atau idle kasar",
+      "source": "BPR",
+      "page": 31,
+      "threshold_v": null,
+      "comparison": null
+    },
+    {
+      "code": "52-1",
+      "component": "ckp",
+      "unit": null,
+      "condition": "Diagnosis rangkaian; waktu deteksi tidak diketahui",
+      "cause": "Rangkaian CKP",
+      "failsafe": "Mesin tidak dapat start",
+      "source": "BPR",
+      "page": 31,
+      "threshold_v": null,
+      "comparison": null
+    }
+  ],
+  "rules": [
+    {
+      "name": "Kontak ON",
+      "description": "Periksa MIL, relay utama, dan saluran suplai. Injektor dan VS memperoleh tegangan aki dari jalur Bl/W; TP mendapat referensi 5V. Durasi prime/tegangan minimum aktivasi tidak ditetapkan di sini.",
+      "page": 26
+    },
+    {
+      "name": "Starter ACG",
+      "description": "Standar samping terlipat, rem belakang ditarik, permintaan start; relay starter/pengisian bekerja dan B3 memperoleh jalur tegangan aki. ACG melalui tiga fasa. Arus, sudut komutasi, waktu crank aktual belum tersedia.",
+      "page": 46
+    },
+    {
+      "name": "ISS",
+      "description": "Mesin panas, sudah pernah melaju di atas 10 km/j, berhenti lebih dari 3 detik, throttle tertutup, ISS aktif dan standar samping terlipat; model restart saat throttle terbuka. Ambang suhu/tegangan firmware tidak diketahui.",
+      "page": 48
+    },
+    {
+      "name": "Relay starter/pengisian",
+      "description": "Relay transfer mengganti jalur starter/pengisian. BPR p72 diagram menunjukkan coil D–E dan kontak A–B, tetapi teks tes terbalik; jangan memberi daya pada terminal berdasarkan tabel ini sebelum cek fisik.",
+      "page": 72
+    },
+    {
+      "name": "Pompa bahan bakar",
+      "description": "Tekanan 263–316 kPa; aliran minimal 82 cm³/10 s. Tekanan berfluktuasi dapat menunjukkan masalah saringan; ikuti langkah BPR.",
+      "page": 73
+    },
+    {
+      "name": "Alternator",
+      "description": "Kapasitas 140 W pada 5.000 rpm. Daya pengisian aktual berubah terhadap rpm, beban, suhu, dan kondisi aki; kurva sebenarnya belum tersedia.",
+      "page": 9
+    }
+  ],
+  "gaps": [
+    {
+      "topic": "Pin 7P/33P",
+      "detail": "11 posisi ECM belum terverifikasi; tidak boleh diperlakukan NC. MIL tidak terbaca kode warnanya. Konektor sisi harness/male harus dibedakan.",
+      "status": "Unknown"
+    },
+    {
+      "topic": "Konflik BPR",
+      "detail": "p26 vs p32 EOT polaritas; p46 pasangan warna stator; p72 teks vs diagram uji relay dan warna saluran charging. Verifikasi memakai manual resolusi tinggi dan continuity tanpa daya.",
+      "status": "Unknown"
+    },
+    {
+      "topic": "Foto fisik",
+      "detail": "Referensi gambar katalog hitam putih; satu foto relay teridentifikasi dari label; foto part lain, warna housing, urutan deret terminal, ukuran serta view konektor belum diverifikasi lengkap.",
+      "status": "Unknown"
+    },
+    {
+      "topic": "Tegangan/pengisian",
+      "detail": "Batas tegangan regulasi pada berbagai rpm, ripple, resistansi internal aki, tegangan cut-off ECM/ISS dan voltage drop maksimum belum diperoleh.",
+      "status": "Unknown"
+    },
+    {
+      "topic": "Arus dan watt",
+      "detail": "Arus aktual ECM, coil relay, pompa, injektor saat PWM, ACG start, solenoid, horn, flasher, inrush, arus charging; tidak disetarakan dengan daya nominal.",
+      "status": "Unknown"
+    },
+    {
+      "topic": "Sensor",
+      "detail": "Kurva suhu EOT, sudut TP, respons O2, VS pulse/rev, CKP timing dan urutan fasa belum diperoleh.",
+      "status": "Unknown"
+    },
+    {
+      "topic": "Proteksi",
+      "detail": "Ukuran kabel OEM, rating terminal, kurva sekring dan relay, kurva panas, batas arus LED modifikasi tidak tersedia.",
+      "status": "Unknown"
+    },
+    {
+      "topic": "Firmware",
+      "detail": "Peta/timing ECM, ambang limp mode, logika interlock lengkap, waktu prime/ISS restart dan nilai histeresis tidak diketahui; simulasi tetap model edukatif.",
+      "status": "Unknown"
+    },
+    {
+      "topic": "Perbedaan model",
+      "detail": "Jangan gabungkan ACF110SF 2012, ACF110CSFE 2014, K93/K2F dengan ACF110CSTG 2015 tanpa kecocokan part/revisi.",
+      "status": "Unknown"
+    },
+    {
+      "topic": "Harness",
+      "detail": "Wiring BPR p74 sudah ditemukan, namun netlist menyeluruh hingga switch/lampu/ground/splice belum ditranskripsi dari gambar yang cukup jelas.",
+      "status": "Unknown"
+    }
+  ],
+  "wire_colors": {
+    "Bl": "Hitam",
+    "Y": "Kuning",
+    "Bu": "Biru",
+    "G": "Hijau",
+    "R": "Merah",
+    "W": "Putih",
+    "Br": "Cokelat",
+    "O": "Jingga",
+    "P": "Merah muda",
+    "Gr": "Abu-abu",
+    "Lb": "Biru muda",
+    "Lg": "Hijau muda"
+  },
+  "connector_orientation": {
+    "A": "ECM 33P hitam, gambar ECM male: kiri ke kanan A11→A1, A22→A12, A33→A23",
+    "B": "ECM 7P cokelat, gambar ECM male: atas B3→B1, bawah B7→B4",
+    "warning": "Sisi harness dapat merupakan cermin; jangan melakukan pengukuran pin tanpa memastikan orientasi."
+  }
+}
