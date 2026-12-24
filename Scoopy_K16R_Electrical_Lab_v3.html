@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="id"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Scoopy Garage 199X — Electrical Lab K16R</title>
+<html lang="id"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Scoopy Garage 199X — Electrical Lab K16R · ProletarTech</title>
 <meta name="description" content="Electrical Lab untuk skema kelistrikan Honda Scoopy FI 2015 (K16R): wiring diagram, jalur kabel, sensor, dan pengujian rangkaian. Berjalan offline di browser.">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="canonical" href="https://proletartech.github.io/SCOOPY-FI-BUKU-SERVIS/Scoopy_K16R_Electrical_Lab_v3.html">
@@ -42,9 +42,29 @@ main{padding:18px 0 35px}.notice{padding:9px 12px;background:#fff0c2;border:2px 
 </style><style>
 .db-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:9px;margin-bottom:16px}.db-stat{border:2px solid #393b32;padding:9px;background:#fff8df;box-shadow:2px 2px #333;color:#242822}.db-stat b{font: bold 25px monospace;display:block;color:#b53f28}.db-stat small{display:block;font-size:12px}
 .db-toolbar{display:grid;grid-template-columns:1fr 1.5fr 1fr;gap:10px;margin-bottom:12px}.db-toolbar label{display:grid;gap:5px;min-width:0;font-size:12px;font-weight:bold}.db-toolbar input,.db-toolbar select{width:100%;box-sizing:border-box}.db-meta{margin:10px 0}.db-table-wrap{overflow:auto;max-height:670px;border:2px solid #3b4139}.db-table{border-collapse:collapse;width:100%;font-size:13px;min-width:690px;color:#242822;background:#fff9e5}.db-table td,.db-table th{text-align:left;padding:9px;border-bottom:1px solid #bdb6a1;vertical-align:top;line-height:1.45}.db-table th{position:sticky;top:0;background:#273938;color:#fff;z-index:1}.db-table tr:nth-child(even){background:#efe7d2}.db-table a{color:#185c7a;font-weight:bold}.db-pill{display:inline-block;border:1px solid #3a473e;padding:1px 5px;font-size:11px;font-weight:bold;background:#d3e9bc}.db-pill.unknown{background:#f7d9a1}.db-pill.derived{background:#cbe4ec}.db-bar{height:8px;overflow:hidden;background:#d4c9ad;margin-top:5px;border:1px solid #51442c}.db-bar i{height:100%;display:block;background:#ce6f3b;transition:width .35s ease}.motion-off .db-bar i,.motion-reduced .db-bar i{transition:none}.db-table small{display:block;color:#666}.db-photo{width:100px;height:100px;object-fit:contain;border:1px solid #b8a889;background:#fff;display:block;margin:6px 0;border-radius:4px}.db-nom{white-space:nowrap;font-weight:bold}.db-table .wirechip{white-space:normal}.db-table td:nth-last-child(1){min-width:100px}@media(max-width:610px){.db-toolbar{grid-template-columns:1fr}.db-table{min-width:600px}.db-stats{grid-template-columns:1fr 1fr}}
-</style></head>
+</style><link rel="icon" type="image/png" sizes="64x64" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:image" content="https://proletartech.github.io/SCOOPY-FI-BUKU-SERVIS/assets/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Electrical Lab wiring diagram Scoopy FI K16R">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://proletartech.github.io/SCOOPY-FI-BUKU-SERVIS/assets/og-cover.png">
+
+<style id="ptBrand">
+/* ProletarTech — kunci brand di kepala halaman */
+.pt-brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;margin:0 0 10px}
+.pt-brand img{width:36px;height:36px;border-radius:7px;display:block;box-shadow:2px 2px 0 rgba(21,27,38,.5)}
+.pt-word{font-family:"Bahnschrift SemiCondensed","Bahnschrift","DIN Alternate","Arial Narrow",sans-serif;
+  font-weight:700;font-size:16px;letter-spacing:.13em;text-transform:uppercase;line-height:1;color:#33502f}
+.pt-word em{font-style:normal;color:#718A66;margin-left:.16em}
+.pt-brand:hover .pt-word em{color:#4d6b45}
+@media print{.pt-brand{display:none!important}}
+</style>
+
+</head>
 <body>
-<header><div class="wrap mast"><div><div class="eyebrow">SCOOPY GARAGE 199X / WIRING WORLD</div><h1>Electrical <span>Lab</span></h1><p class="sub">Scoopy ACF110CST · PGM-FI, ISS, ACG dan pemeriksaan listrik</p></div><div class="stamp">K16R LAB<br>2015 / PGM-FI</div></div></header>
+<header><div class="wrap mast"><div><a class="pt-brand" href="./" title="ProletarTech"><img src="assets/logo-tile.png" alt="Logo ProletarTech" width="36" height="36"><span class="pt-word">Proletar<em>Tech</em></span></a><div class="eyebrow">SCOOPY GARAGE 199X / WIRING WORLD</div><h1>Electrical <span>Lab</span></h1><p class="sub">Scoopy ACF110CST · PGM-FI, ISS, ACG dan pemeriksaan listrik</p></div><div class="stamp">K16R LAB<br>2015 / PGM-FI</div></div></header>
 <div class="topbar"><div class="wrap"><strong>▶ ELECTRICAL DIGITAL LAB</strong><small>Offline • Rujukan BPR + model simulasi</small></div></div>
 <main><div class="wrap">
 <nav class="labtabs" aria-label="Mode Electrical Lab"><button class="btn" data-view="vehicle" aria-pressed="true">MOTOR / ECM / ISS</button><button class="btn" data-view="dc" aria-pressed="false">WIRING & DAYA DC</button><button class="btn" data-view="atlas" aria-pressed="false">ATLAS PART & PINOUT</button><button class="btn" data-view="spec" aria-pressed="false">SPESIFIKASI & UJI</button><button class="btn" data-view="database" aria-pressed="false">DATABASE TEKNIS</button><button class="btn" data-view="harness" aria-pressed="false">LIVE HARNESS</button><button class="btn" data-view="bench" aria-pressed="false">RELAY &amp; SENSOR</button></nav><div id="page-vehicle" data-page>
