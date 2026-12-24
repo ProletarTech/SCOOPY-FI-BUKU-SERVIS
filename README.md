@@ -27,6 +27,20 @@ prosedur bongkar — semuanya di satu berkas HTML yang bisa dipakai di bengkel t
 Berkas lama `Scoopy_Garage_199X_Arcade_Worlds_Database_v3.html` masih ada sebagai pengalih ke
 halaman utama, jadi tautan lama tetap jalan.
 
+## Halaman part untuk pencarian
+
+Selain aplikasinya, repo ini serve `suku-cadang/` — 48 halaman **HTML murni tanpa JavaScript**
+(isinya sama, datanya dibaca dari berkas basis data yang sama):
+
+- `suku-cadang/index.html` — 46 blok gambar katalog + glosarium istilah bengkel → nomor part
+- `suku-cadang/<blok>.html` — satu halaman per blok: gambar exploded, tabel nomor part, qty,
+  dan tautan langsung ke halaman PDF katalog
+- `suku-cadang/nomor-part.html` — 729 nomor urut A–Z
+
+Gambar exploded yang di aplikasi berupa base64, di halaman ini dikeluarkan jadi berkas
+`img/ex/*.jpg` supaya bisa ikut terindeks Google Images. Total 48 halaman ±1,2 MB, halaman
+terbesar 274 KB.
+
 ## Isi datanya
 
 - **917 foto part** asli katalog (`img/pn/`), dinamai menurut nomor part Honda
