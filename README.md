@@ -18,10 +18,14 @@ prosedur bongkar — semuanya di satu berkas HTML yang bisa dipakai di bengkel t
 
 | Berkas | Isi | Ukuran |
 |---|---|---|
-| [`Scoopy_Garage_199X_Arcade_Worlds_Database_v3.html`](https://proletartech.github.io/SCOOPY-FI-BUKU-SERVIS/Scoopy_Garage_199X_Arcade_Worlds_Database_v3.html) | **Lengkap.** Katalog part + foto + exploded view, jadwal servis, spesifikasi, DTC, odometer, ilustrasi garasi piksel | ~9,7 MB |
+| [`index.html`](https://proletartech.github.io/SCOOPY-FI-BUKU-SERVIS/) — **halaman utama** | **Lengkap.** Katalog part + foto + exploded view, jadwal servis, spesifikasi, DTC, odometer, ilustrasi garasi piksel | ~9,7 MB |
 | [`Scoopy_Garage_199X_Arcade_Worlds_Electrical_Lab.html`](https://proletartech.github.io/SCOOPY-FI-BUKU-SERVIS/Scoopy_Garage_199X_Arcade_Worlds_Electrical_Lab.html) | Lengkap **+ Electrical Lab** (diagram listrik K16R tertanam di dalamnya) | ~8,5 MB |
 | [`Scoopy_Garage_199X.html`](https://proletartech.github.io/SCOOPY-FI-BUKU-SERVIS/Scoopy_Garage_199X.html) | **Ringkas** — tanpa layer arcade, muat lebih cepat di HP lama | ~7,0 MB |
 | [`Scoopy_K16R_Electrical_Lab_v3.html`](https://proletartech.github.io/SCOOPY-FI-BUKU-SERVIS/Scoopy_K16R_Electrical_Lab_v3.html) | **Electrical Lab saja** — penelusuran rangkaian PGM-FI, ISS, ACG | ~2,1 MB |
+| [`versi.html`](https://proletartech.github.io/SCOOPY-FI-BUKU-SERVIS/versi.html) | Daftar pemilih keempat versi di atas | ~10 KB |
+
+Berkas lama `Scoopy_Garage_199X_Arcade_Worlds_Database_v3.html` masih ada sebagai pengalih ke
+halaman utama, jadi tautan lama tetap jalan.
 
 ## Isi datanya
 
@@ -62,8 +66,9 @@ Scoopy_K16R_Electrical_Database.json     cadangan basis data kelistrikan
 ## Susunan repo
 
 ```
-├── index.html                              halaman pembuka + daftar aplikasi
-├── Scoopy_Garage_199X*.html                3 varian buku servis
+├── index.html                              buku servis lengkap (halaman utama situs)
+├── versi.html                              pemilih versi
+├── Scoopy_Garage_199X*.html                2 varian buku servis + pengalih nama lama
 ├── Scoopy_K16R_Electrical_Lab_v3.html      Electrical Lab berdiri sendiri
 ├── Scoopy_K16R_*.json                      basis data yang bisa diekspor/diimpor
 ├── img/pn/                                 917 foto part (nama = nomor part Honda)
