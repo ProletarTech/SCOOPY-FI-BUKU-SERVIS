@@ -7,6 +7,7 @@ Honda_Scoopy_ACF110CSTG_K16R_Arsip_Teknis/
 
 # backup lokal hasil suntingan
 *.bak-*.html
+*.bak-*.json
 
 # alat bin editor (repo SCOOPY-FI-BIN-EDITOR-REMAP)
 Editor bin K25G-611.html
