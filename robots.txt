@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+# PDF katalog & pedoman reparasi adalah materi berhak cipta AHM.
+# Hapus baris Disallow berikut kalau mau ikut terindeks Google.
+Disallow: /*.pdf$
+Disallow: /*.json$
+
+Sitemap: https://proletartech.github.io/SCOOPY-FI-BUKU-SERVIS/sitemap.xml
